@@ -1,0 +1,1016 @@
+OrderID,OrderDate,Customer,City,Category,Product,Quantity,UnitPrice,Discount,Payment,Rating
+1001,2025-10-07,C024,Biratnagar,Groceries,Noodles Box,6,680.0,0.0,eSewa,4.0
+1002,2025-12-15,C005,Lalitpur,Clothing,Jacket,1,4573.0,0.0,Khalti,5.0
+1003,2025-06-08,C076,Kathmandu,Groceries,Tea Pack,3,462.0,0.05,eSewa,3.0
+1004,2025-07-01,C082,Bhaktapur,Home,Chair,2,6283.0,0.0,Card,1.0
+1005,2025-11-06,C093,Kathmandu,Electronics,Smartwatch,3,11453.0,0.0,Khalti,5.0
+1006,2025-08-04,C115,Biratnagar,Groceries,Rice 25kg,7,3181.0,0.0,Card,5.0
+1007,2025-10-21,C060,Lalitpur,Groceries,Tea Pack,4,462.0,0.05,eSewa,4.0
+1008,2025-07-15,C100,Kathmandu,Groceries,Rice 25kg,2,3248.0,0.1,Cash,5.0
+1009,2025-04-02,C086,,Electronics,Smartwatch,1,12242.0,0.1,Cash,5.0
+1010,2025-10-23,C034,Biratnagar,Clothing,Jeans,1,2971.0,0.1,Card,4.0
+1011,2025-02-25,C102,Kathmandu,Clothing,T-Shirt,2,1168.0,0.1,Cash,5.0
+1012,2025-03-26,C007,Hetauda,Groceries,Tea Pack,2,451.0,0.1,Khalti,5.0
+1013,2025-09-25,C072,Biratnagar,Home,Lamp,3,1747.0,0.0,Cash,4.0
+1014,2025-10-23,C113,Bhaktapur,Groceries,Noodles Box,4,716.0,0.05,eSewa,
+1015,2025-11-24,C080,Kathmandu,Clothing,Jeans,3,2909.0,0.0,Cash,1.0
+1016,2025-04-27,C113,Bhaktapur,Electronics,Phone,1,44061.0,0.0,Khalti,3.0
+1017,2025-02-17,C007,Hetauda,Home,Chair,2,6504.0,0.0,Card,5.0
+1018,2025-12-13,C064,Kathmandu,Electronics,Headphones,3,3495.0,0.1,Cash,5.0
+1019,2025-03-07,C094,Pokhara,Groceries,Cooking Oil,2,909.0,0.1,Cash,3.0
+1020,2025-03-26,C078,Kathmandu,Home,Chair,1,6459.0,0.15,eSewa,4.0
+1021,2025-05-05,C106,Pokhara,Groceries,Tea Pack,3,469.0,,Khalti,3.0
+1022,2025-08-14,C056,Bhaktapur,Clothing,Jeans,2,3102.0,0.1,Khalti,3.0
+1023,2025-11-21,C082,Pokhara,Groceries,Cooking Oil,8,934.0,0.0,,5.0
+1024,2025-10-26,C051,Lalitpur,Groceries,Cooking Oil,2,912.0,0.1,Card,4.0
+1025,2025-10-15,C105,Pokhara,Groceries,Rice 25kg,2,3243.0,0.1,Cash,
+1026,2025-03-16,C015,Kathmandu,Electronics,Phone,3,45491.0,0.1,Card,4.0
+1027,2025-06-02,C031,Kathmandu,Clothing,Jeans,3,2980.0,0.0,eSewa,
+1028,2025-07-23,C012,Biratnagar,Electronics,Smartwatch,1,11787.0,0.0,Cash,5.0
+1029,2025-03-04,C085,Lalitpur,Electronics,Headphones,2,3532.0,0.15,eSewa,5.0
+1030,2025-04-27,C028,,Home,Chair,1,6192.0,0.0,,
+1031,2025-05-12,C039,Biratnagar,Home,Desk,1,13310.0,0.0,Cash,4.0
+1032,2025-02-24,C101,Kathmandu,Groceries,Rice 25kg,5,3313.0,0.0,Cash,4.0
+1033,2025-08-23,C044,,Clothing,Jacket,2,4296.0,0.0,Cash,4.0
+1034,2025-10-14,C018,Kathmandu,Clothing,Jeans,2,3007.0,,Cash,3.0
+1035,2025-01-30,C003,Hetauda,Clothing,Shoes,3,5563.0,0.15,Cash,
+1036,2025-07-24,C028,Bhaktapur,Electronics,Smartwatch,1,11638.0,0.1,eSewa,5.0
+1037,2025-10-31,C110,,Electronics,Headphones,2,3639.0,0.15,Cash,4.0
+1038,2025-10-23,C066,Kathmandu,Clothing,Jacket,3,4361.0,0.0,eSewa,4.0
+1039,2025-11-07,C120,Kathmandu,Electronics,Smartwatch,3,12461.0,0.0,Khalti,2.0
+1040,2025-07-10,C026,Lalitpur,Home,Chair,1,6671.0,0.0,Khalti,5.0
+1041,2025-11-08,C043,Pokhara,Clothing,T-Shirt,3,1169.0,0.0,eSewa,3.0
+1042,2025-04-13,C020,Hetauda,Groceries,Noodles Box,2,676.0,0.0,Cash,4.0
+1043,2025-06-03,C048,Biratnagar,Home,Desk,2,13743.0,0.1,Cash,5.0
+1044,2025-03-17,C068,Pokhara,Clothing,Jeans,2,2969.0,0.15,Cash,4.0
+1045,2025-07-19,C097,Bhaktapur,Groceries,Tea Pack,4,439.0,0.05,Khalti,5.0
+1046,2025-06-17,C045,Hetauda,Groceries,Noodles Box,3,735.0,0.0,Khalti,3.0
+1047,2025-04-13,C093,Pokhara,Clothing,T-Shirt,3,1168.0,0.0,Card,5.0
+1048,2025-10-24,C076,Lalitpur,Clothing,Jeans,3,3099.0,0.0,Cash,5.0
+1049,2025-05-14,C036,Hetauda,Home,Blender,2,4057.0,0.0,Card,4.0
+1050,2025-04-27,C110,Kathmandu,Electronics,Headphones,3,3668.0,0.05,Cash,4.0
+1051,2025-02-25,C053,Hetauda,Electronics,Laptop,1,82667.0,0.0,Khalti,4.0
+1052,2025-07-06,C019,Kathmandu,Electronics,Phone,2,44648.0,0.05,Cash,5.0
+1053,2025-05-10,C116,Lalitpur,Groceries,Tea Pack,4,453.0,0.1,Card,5.0
+1054,2025-06-07,C110,Biratnagar,Home,Blender,3,4041.0,0.0,Card,5.0
+1055,2025-04-11,C006,Lalitpur,Home,Desk,3,14444.0,0.0,Cash,5.0
+1056,2025-10-27,C109,Lalitpur,Groceries,Tea Pack,6,440.0,0.0,Card,4.0
+1057,2025-12-02,C114,Lalitpur,Clothing,Jeans,3,3015.0,0.0,Khalti,4.0
+1058,2025-08-01,C100,Kathmandu,Home,Desk,1,14069.0,0.05,Cash,3.0
+1059,2025-10-01,C031,Kathmandu,Electronics,Phone,3,45462.0,0.1,eSewa,5.0
+1060,2025-11-18,C076,Kathmandu,Electronics,Phone,2,43000.0,0.1,Card,5.0
+1061,2025-12-31,C065,Lalitpur,Home,Blender,3,4061.0,0.05,Cash,4.0
+1062,2025-09-19,C075,Pokhara,Clothing,Jeans,3,2898.0,0.0,Cash,3.0
+1063,2025-11-23,C074,Kathmandu,Home,Lamp,2,1764.0,0.0,Cash,4.0
+1064,2025-11-27,C077,Hetauda,Groceries,Cooking Oil,3,868.0,0.0,Cash,5.0
+1065,2025-11-02,C062,Pokhara,Home,Desk,2,14591.0,0.0,Card,5.0
+1066,2025-07-16,C083,Pokhara,Home,Desk,2,14018.0,0.1,eSewa,3.0
+1067,2025-02-04,C064,Pokhara,Home,Desk,3,14173.0,0.0,eSewa,2.0
+1068,2025-01-07,C002,Kathmandu,Clothing,Shoes,2,5422.0,0.0,Khalti,4.0
+1069,2025-07-23,C005,Bhaktapur,Electronics,Phone,2,43993.0,0.0,Card,2.0
+1070,2025-07-30,C115,Pokhara,Clothing,T-Shirt,2,1200.0,0.0,eSewa,5.0
+1071,2025-06-23,C110,Kathmandu,Electronics,Laptop,1,83252.0,0.15,eSewa,4.0
+1072,2025-08-31,C071,Hetauda,Clothing,Jeans,1,2953.0,0.0,Cash,4.0
+1073,2025-08-24,C021,Biratnagar,Groceries,Tea Pack,6,448.0,0.0,Cash,3.0
+1074,2025-11-11,C094,Bhaktapur,Electronics,Phone,2,45026.0,0.0,Card,4.0
+1075,2025-02-16,C018,Biratnagar,Electronics,Headphones,2,3670.0,0.1,eSewa,5.0
+1076,2025-04-06,C046,Hetauda,Clothing,T-Shirt,3,1167.0,0.05,Card,4.0
+1077,2025-11-02,C040,Pokhara,Clothing,T-Shirt,3,1199.0,0.05,Cash,1.0
+1078,2025-11-14,C002,Lalitpur,Home,Chair,1,6272.0,0.0,Khalti,3.0
+1079,2025-12-29,C097,Lalitpur,Home,Chair,1,6402.0,0.0,,5.0
+1080,2025-11-19,C062,Kathmandu,Groceries,Rice 25kg,7,3270.0,0.1,Khalti,5.0
+1081,2025-11-23,C038,Kathmandu,Home,Blender,3,4063.0,0.0,eSewa,3.0
+1082,2025-05-14,C061,Kathmandu,Clothing,Jacket,1,4537.0,0.0,eSewa,4.0
+1083,2025-06-21,C001,Bhaktapur,Groceries,Tea Pack,5,446.0,0.05,eSewa,2.0
+1084,2025-04-25,C053,Biratnagar,Electronics,Headphones,1,3343.0,0.0,Cash,4.0
+1085,2025-09-16,C063,Biratnagar,Electronics,Laptop,2,88681.0,0.0,eSewa,2.0
+1086,2025-12-05,C041,Pokhara,Electronics,Headphones,3,3470.0,0.1,eSewa,5.0
+1087,2025-05-27,C100,Kathmandu,Home,Desk,3,14397.0,0.0,eSewa,5.0
+1088,2025-08-26,C030,Pokhara,Clothing,Jeans,2,2975.0,,Cash,3.0
+1089,2025-05-07,C017,Lalitpur,Electronics,Phone,1,46968.0,0.0,Cash,4.0
+1090,2025-03-14,C064,Hetauda,Clothing,Jacket,2,4406.0,0.1,Cash,2.0
+1091,2025-03-25,C107,Hetauda,Electronics,Smartwatch,2,11895.0,0.0,Card,3.0
+1092,2025-01-25,C046,Hetauda,Home,Chair,1,6668.0,0.0,eSewa,
+1093,2025-12-10,C006,Biratnagar,Clothing,Shoes,3,5414.0,0.05,,3.0
+1094,2025-06-21,C117,Hetauda,Clothing,Jacket,3,4439.0,0.05,eSewa,5.0
+1095,2025-11-11,C054,Pokhara,Clothing,Jacket,1,4723.0,0.15,eSewa,1.0
+1096,2025-10-09,C021,Kathmandu,Home,Blender,1,4223.0,0.0,Cash,5.0
+1097,2025-03-23,C074,Kathmandu,Clothing,Shoes,1,5604.0,0.0,Card,2.0
+1098,2025-03-16,C039,Pokhara,Electronics,Smartwatch,3,12172.0,0.05,Cash,4.0
+1099,2025-11-06,C113,Kathmandu,Electronics,Smartwatch,2,12394.0,0.05,Cash,4.0
+1100,2025-04-23,C036,Kathmandu,Groceries,Rice 25kg,6,3316.0,0.0,Cash,5.0
+1101,2025-11-28,C067,Hetauda,Groceries,Noodles Box,4,704.0,0.05,Cash,3.0
+1102,2025-03-01,C066,Kathmandu,Home,Desk,1,13712.0,0.0,Cash,3.0
+1103,2025-10-08,C030,Hetauda,Clothing,Jacket,2,4285.0,0.1,eSewa,5.0
+1104,2025-11-06,C060,Biratnagar,Groceries,Rice 25kg,6,3237.0,0.1,Cash,5.0
+1105,2025-04-11,C014,Lalitpur,Groceries,Noodles Box,2,723.0,0.0,Cash,4.0
+1106,2025-04-28,C078,Bhaktapur,Home,Chair,1,6468.0,0.15,Cash,1.0
+1107,2025-12-16,C091,Pokhara,Clothing,Shoes,2,5316.0,0.15,eSewa,3.0
+1108,2025-04-23,C115,Lalitpur,Clothing,Jacket,3,4405.0,0.0,eSewa,5.0
+1109,2025-07-03,C040,Kathmandu,Electronics,Phone,2,45045.0,0.0,Cash,4.0
+1110,2025-07-04,C035,Hetauda,Groceries,Tea Pack,7,465.0,0.05,Cash,4.0
+1111,2025-04-18,C066,Pokhara,Clothing,T-Shirt,1,1161.0,0.0,Khalti,3.0
+1112,2025-10-29,C084,Kathmandu,Electronics,Headphones,3,3539.0,0.0,eSewa,3.0
+1113,2025-10-28,C120,Bhaktapur,Clothing,Shoes,3,5639.0,0.0,eSewa,5.0
+1114,2025-06-11,C004,Bhaktapur,Home,Blender,3,4383.0,0.15,Card,5.0
+1115,2025-11-11,C029,Pokhara,Electronics,Headphones,2,3366.0,0.0,eSewa,
+1116,2025-04-01,C032,Lalitpur,Groceries,Rice 25kg,8,3336.0,0.1,Khalti,5.0
+1117,2025-01-02,C031,Kathmandu,Groceries,Noodles Box,1,707.0,0.0,Card,4.0
+1118,2025-09-01,C056,,Home,Desk,1,14373.0,0.0,eSewa,3.0
+1119,2025-12-29,C105,Kathmandu,Clothing,Jeans,2,2866.0,0.1,Cash,4.0
+1120,2025-01-17,C004,Kathmandu,Home,Desk,3,14009.0,0.0,eSewa,5.0
+1121,2025-03-30,C098,Kathmandu,Home,Blender,2,4252.0,0.0,Card,4.0
+1122,2025-08-10,C075,Pokhara,Home,Blender,3,4119.0,0.0,Cash,4.0
+1123,2025-11-06,C074,Pokhara,Electronics,Headphones,3,3476.0,0.05,Khalti,
+1124,2025-02-07,C082,Pokhara,Clothing,Jeans,1,3016.0,0.0,Khalti,3.0
+1125,2025-06-18,C014,Kathmandu,Electronics,Headphones,1,3518.0,0.0,Cash,5.0
+1126,2025-10-23,C090,Kathmandu,Clothing,T-Shirt,1,1145.0,0.0,Khalti,4.0
+1127,2025-06-08,C030,Lalitpur,Clothing,T-Shirt,3,1193.0,0.0,Cash,4.0
+1128,2025-03-22,C062,Kathmandu,Electronics,Headphones,3,3400.0,0.0,Card,4.0
+1129,2025-03-25,C082,Bhaktapur,Electronics,Laptop,1,88542.0,0.05,Khalti,4.0
+1130,2025-06-24,C073,Hetauda,Home,Chair,1,6810.0,0.0,Cash,4.0
+1131,2025-07-24,C039,Pokhara,Electronics,Headphones,2,3430.0,0.0,Card,4.0
+1132,2025-11-17,C048,Hetauda,Groceries,Noodles Box,7,677.0,0.05,eSewa,
+1133,2025-10-01,C058,Kathmandu,Home,Desk,3,13607.0,0.1,Cash,5.0
+1134,2025-10-11,C005,Kathmandu,Clothing,T-Shirt,3,1197.0,0.0,Card,5.0
+1135,2025-12-24,C088,Bhaktapur,Home,Chair,1,6743.0,0.0,Cash,3.0
+1136,2025-06-25,C012,Biratnagar,Electronics,Headphones,1,3500.0,0.0,eSewa,4.0
+1137,2025-06-21,C056,Biratnagar,Groceries,Cooking Oil,7,860.0,0.15,Cash,4.0
+1138,2025-11-30,C079,Kathmandu,Clothing,Jacket,2,4293.0,0.0,Cash,1.0
+1139,2025-04-15,C010,Biratnagar,Groceries,Cooking Oil,8,875.0,0.0,eSewa,5.0
+1140,2025-10-19,C120,Pokhara,Electronics,Phone,2,46542.0,0.0,Cash,3.0
+1141,2025-10-25,C046,,Clothing,Jeans,2,3036.0,0.0,Card,3.0
+1142,2025-02-11,C002,Kathmandu,Clothing,Shoes,1,5535.0,0.0,eSewa,3.0
+1143,2025-07-19,C080,Hetauda,Groceries,Noodles Box,4,687.0,0.0,eSewa,3.0
+1144,2025-03-27,C067,Kathmandu,Home,Desk,3,14601.0,0.05,Cash,3.0
+1145,2025-03-20,C077,Biratnagar,Clothing,T-Shirt,3,1180.0,0.05,Khalti,4.0
+1146,2025-07-17,C091,Lalitpur,Clothing,T-Shirt,1,1240.0,0.05,eSewa,4.0
+1147,2025-05-04,C058,Bhaktapur,Clothing,Jacket,3,4678.0,0.1,Cash,3.0
+1148,2025-11-03,C100,Bhaktapur,Clothing,Shoes,2,5491.0,0.0,eSewa,3.0
+1149,2025-11-26,C045,Biratnagar,Clothing,Shoes,2,5717.0,0.15,eSewa,5.0
+1150,2025-11-04,C066,Kathmandu,Electronics,Smartwatch,3,11732.0,0.1,eSewa,2.0
+1151,2025-04-24,C020,Kathmandu,Groceries,Tea Pack,7,457.0,0.1,eSewa,4.0
+1152,2025-04-27,C075,Lalitpur,Groceries,Tea Pack,4,431.0,0.1,eSewa,4.0
+1153,2025-04-19,C032,Pokhara,Electronics,Smartwatch,1,11969.0,0.0,Khalti,4.0
+1154,2025-02-27,C084,Kathmandu,Home,Desk,3,13604.0,0.0,eSewa,5.0
+1155,2025-12-08,C097,Kathmandu,Electronics,Headphones,3,3347.0,0.0,eSewa,4.0
+1156,2025-06-21,C104,Pokhara,Home,Chair,1,6177.0,0.0,eSewa,5.0
+1157,2025-04-06,C112,Kathmandu,Clothing,T-Shirt,3,1179.0,0.0,Khalti,5.0
+1158,2025-11-13,C015,Kathmandu,Home,Desk,2,14125.0,0.0,Khalti,3.0
+1159,2025-06-20,C017,Hetauda,Home,Blender,2,4181.0,0.0,Cash,3.0
+1160,2025-01-15,C112,Pokhara,Groceries,Tea Pack,4,441.0,0.15,Cash,3.0
+1161,2025-03-10,C046,Hetauda,Electronics,Smartwatch,3,12589.0,0.05,eSewa,4.0
+1162,2025-09-30,C004,Hetauda,Groceries,Rice 25kg,3,3341.0,0.05,Card,4.0
+1163,2025-10-31,C035,Kathmandu,Electronics,Phone,2,43315.0,0.0,eSewa,3.0
+1164,2025-03-31,C101,Bhaktapur,Electronics,Smartwatch,3,11898.0,0.05,eSewa,3.0
+1165,2025-11-28,C043,Lalitpur,Home,Blender,3,4263.0,0.1,Khalti,4.0
+1166,2025-11-14,C010,Bhaktapur,Clothing,Shoes,3,5628.0,0.05,Card,4.0
+1167,2025-11-14,C087,Kathmandu,Groceries,Tea Pack,1,444.0,0.05,eSewa,4.0
+1168,2025-04-07,C024,Kathmandu,Groceries,Noodles Box,3,717.0,0.0,Cash,5.0
+1169,2025-01-22,C043,Kathmandu,Clothing,Shoes,3,5293.0,0.0,Card,3.0
+1170,2025-11-18,C001,Lalitpur,Groceries,Noodles Box,5,688.0,0.05,Cash,4.0
+1171,2025-05-11,C073,Hetauda,Clothing,Jacket,2,4597.0,0.15,Card,5.0
+1172,2025-09-21,C054,Bhaktapur,Clothing,Jeans,3,3038.0,0.0,Card,4.0
+1173,2025-10-26,C105,Bhaktapur,Clothing,Shoes,1,5685.0,0.0,eSewa,4.0
+1174,2025-02-24,C041,Hetauda,Groceries,Noodles Box,5,668.0,0.0,eSewa,4.0
+1175,2025-10-30,C025,Bhaktapur,Electronics,Laptop,2,82232.0,0.0,Card,2.0
+1176,2025-12-05,C020,Kathmandu,Electronics,Smartwatch,3,11458.0,0.15,Cash,5.0
+1177,2025-10-19,C025,Biratnagar,Clothing,Jacket,1,4361.0,0.1,Cash,4.0
+1178,2025-07-07,C055,Pokhara,Groceries,Tea Pack,1,428.0,0.0,Khalti,4.0
+1179,2025-11-20,C011,Kathmandu,Groceries,Cooking Oil,6,900.0,0.0,Khalti,4.0
+1180,2025-08-13,C049,Lalitpur,Home,Chair,3,6518.0,0.0,Cash,4.0
+1181,2025-10-23,C103,Hetauda,Groceries,Cooking Oil,4,914.0,0.0,Cash,3.0
+1182,2025-11-08,C093,Kathmandu,Groceries,Rice 25kg,1,3163.0,0.05,Card,5.0
+1183,2025-10-24,C077,Lalitpur,Clothing,Jeans,3,2851.0,0.1,eSewa,4.0
+1184,2025-05-03,C108,Kathmandu,Clothing,Jeans,2,3052.0,0.05,Card,1.0
+1185,2025-02-20,C094,Kathmandu,Groceries,Cooking Oil,5,860.0,0.0,Cash,4.0
+1186,2025-04-12,C079,Kathmandu,Home,Chair,3,6738.0,0.1,Card,5.0
+1187,2025-08-03,C104,Bhaktapur,Clothing,T-Shirt,1,1143.0,0.1,Cash,4.0
+1188,2025-08-04,C015,Biratnagar,Electronics,Phone,1,45137.0,0.0,Cash,
+1189,2025-09-06,C099,Kathmandu,Home,Chair,2,6757.0,0.05,Cash,4.0
+1190,2025-06-18,C036,Kathmandu,Clothing,Jeans,1,3022.0,0.05,eSewa,5.0
+1191,2025-11-01,C088,Kathmandu,Groceries,Tea Pack,2,455.0,0.1,Card,4.0
+1192,2025-11-28,C110,Kathmandu,Electronics,Phone,3,45817.0,,Cash,5.0
+1193,2025-04-16,C060,Lalitpur,Electronics,Phone,3,43301.0,0.0,eSewa,2.0
+1194,2025-10-21,C011,Bhaktapur,Groceries,Rice 25kg,5,3256.0,0.0,Card,5.0
+1195,2025-10-08,C045,Lalitpur,Electronics,Headphones,1,3633.0,0.0,eSewa,5.0
+1196,2025-08-11,C049,Pokhara,Electronics,Smartwatch,1,12569.0,0.0,Khalti,4.0
+1197,2025-03-22,C113,Lalitpur,Home,Chair,3,6463.0,0.1,Cash,4.0
+1198,2025-11-02,C114,Kathmandu,Groceries,Noodles Box,6,689.0,0.0,,3.0
+1199,2025-12-15,C069,Kathmandu,Electronics,Headphones,1,3589.0,0.0,eSewa,4.0
+1200,2025-10-18,C115,Hetauda,Clothing,Jacket,2,4519.0,0.15,eSewa,3.0
+1201,2025-11-29,C053,Biratnagar,Groceries,Tea Pack,4,439.0,0.05,Card,1.0
+1202,2025-12-25,C050,Hetauda,Groceries,Rice 25kg,3,3095.0,0.0,Cash,5.0
+1203,2025-05-30,C101,Hetauda,Clothing,Jacket,2,4352.0,,Cash,3.0
+1204,2025-09-29,C081,Lalitpur,Electronics,Phone,3,44816.0,0.0,Khalti,
+1205,2025-07-21,C063,Hetauda,Electronics,Phone,2,43516.0,0.0,eSewa,3.0
+1206,2025-12-26,C055,Pokhara,Electronics,Smartwatch,3,11424.0,0.05,Card,4.0
+1207,2025-02-09,C085,Kathmandu,Electronics,Laptop,2,81193.0,0.0,Card,4.0
+1208,2025-06-25,C091,Kathmandu,Home,Blender,2,4381.0,0.0,Cash,3.0
+1209,2025-11-19,C059,Kathmandu,Electronics,Laptop,2,81370.0,0.0,Cash,4.0
+1210,2025-05-02,C004,Kathmandu,Clothing,Jacket,3,4308.0,0.1,eSewa,5.0
+1211,2025-11-01,C013,Pokhara,Home,Desk,3,13932.0,0.0,,4.0
+1212,2025-06-13,C018,Bhaktapur,Home,Blender,1,4093.0,0.1,eSewa,5.0
+1213,2025-12-23,C056,Biratnagar,Electronics,Headphones,3,3662.0,0.0,eSewa,4.0
+1214,2025-11-21,C074,Lalitpur,Groceries,Rice 25kg,6,3332.0,0.05,eSewa,4.0
+1215,2025-05-09,C097,Kathmandu,Home,Lamp,3,1783.0,0.0,eSewa,3.0
+1216,2025-10-28,C028,Bhaktapur,Home,Chair,1,6467.0,0.0,Cash,2.0
+1217,2025-05-24,C095,Pokhara,Electronics,Phone,3,44438.0,0.05,eSewa,5.0
+1218,2025-09-16,C080,Kathmandu,Electronics,Smartwatch,1,11445.0,0.05,eSewa,4.0
+1219,2025-10-04,C007,Kathmandu,Groceries,Tea Pack,4,441.0,0.0,Cash,4.0
+1220,2025-11-10,C043,Pokhara,Clothing,Jacket,3,4330.0,0.0,Cash,5.0
+1221,2025-01-11,C037,Kathmandu,Clothing,Shoes,1,5281.0,0.0,Cash,3.0
+1222,2025-04-04,C107,Biratnagar,Clothing,Jacket,3,4527.0,0.0,Cash,5.0
+1223,2025-10-16,C111,Biratnagar,Home,Lamp,2,1728.0,0.05,Card,3.0
+1224,2025-08-29,C099,Bhaktapur,Groceries,Tea Pack,7,432.0,0.0,Cash,5.0
+1225,2025-07-31,C064,Kathmandu,Clothing,T-Shirt,1,1198.0,0.05,eSewa,3.0
+1226,2025-01-24,C060,Biratnagar,Groceries,Cooking Oil,7,895.0,0.0,Cash,2.0
+1227,2025-05-29,C038,Bhaktapur,Electronics,Smartwatch,3,11565.0,0.0,Cash,4.0
+1228,2025-11-17,C093,Kathmandu,Home,Blender,2,3992.0,0.0,Cash,3.0
+1229,2025-01-14,C011,Lalitpur,Home,Chair,3,6300.0,0.0,Cash,5.0
+1230,2025-06-18,C033,Lalitpur,Electronics,Smartwatch,1,11683.0,0.0,Khalti,4.0
+1231,2025-12-08,C017,Pokhara,Electronics,Headphones,2,3605.0,0.15,Cash,3.0
+1232,2025-01-22,C060,Kathmandu,Clothing,Jacket,1,4687.0,0.0,Cash,3.0
+1233,2025-10-24,C036,Lalitpur,Groceries,Noodles Box,7,693.0,0.1,Cash,5.0
+1234,2025-04-20,C024,Kathmandu,Home,Lamp,1,1783.0,0.0,Card,4.0
+1235,2025-11-18,C046,Kathmandu,Groceries,Cooking Oil,3,919.0,0.0,eSewa,5.0
+1236,2025-10-23,C104,Kathmandu,Groceries,Noodles Box,7,709.0,0.0,eSewa,2.0
+1237,2025-11-22,C067,Hetauda,Clothing,Jacket,2,4358.0,0.0,Card,5.0
+1238,2025-04-02,C099,Kathmandu,Groceries,Tea Pack,3,432.0,0.05,eSewa,4.0
+1239,2025-08-15,C110,Pokhara,Electronics,Phone,2,44719.0,0.1,Card,4.0
+1240,2025-10-30,C109,Pokhara,Electronics,Smartwatch,2,12078.0,0.05,eSewa,4.0
+1241,2025-04-15,C043,Hetauda,Groceries,Rice 25kg,6,3084.0,0.05,eSewa,2.0
+1242,2025-04-09,C106,Lalitpur,Groceries,Cooking Oil,8,881.0,0.0,Cash,5.0
+1243,2025-01-12,C110,,Electronics,Phone,2,44127.0,0.0,eSewa,5.0
+1244,2025-12-14,C116,Kathmandu,Clothing,Jacket,3,4393.0,0.1,eSewa,4.0
+1245,2025-10-15,C043,Kathmandu,Home,Desk,3,13945.0,0.0,Card,5.0
+1246,2025-09-28,C028,Lalitpur,Groceries,Noodles Box,8,711.0,0.0,Khalti,3.0
+1247,2025-10-22,C071,Pokhara,Home,Desk,3,14013.0,0.15,Khalti,3.0
+1248,2025-08-15,C112,Biratnagar,Clothing,Jacket,3,4366.0,0.15,Cash,2.0
+1249,2025-07-22,C109,Hetauda,Clothing,Jacket,2,4321.0,0.05,eSewa,4.0
+1250,2025-07-11,C069,Pokhara,Clothing,T-Shirt,1,1239.0,0.0,eSewa,2.0
+1251,2025-09-30,C018,Hetauda,Home,Desk,2,13971.0,0.1,Card,4.0
+1252,2025-03-27,C051,Lalitpur,Groceries,Cooking Oil,2,861.0,0.0,Card,2.0
+1253,2025-11-22,C086,Kathmandu,Clothing,Jacket,1,4391.0,0.0,Khalti,5.0
+1254,2025-11-06,C068,Lalitpur,Electronics,Headphones,3,3606.0,0.0,eSewa,5.0
+1255,2025-05-29,C042,Kathmandu,Electronics,Phone,3,46133.0,0.15,,4.0
+1256,2025-09-04,C042,Biratnagar,Home,Desk,1,14526.0,0.15,Cash,3.0
+1257,2025-03-02,C008,Kathmandu,Groceries,Noodles Box,5,707.0,0.05,Card,5.0
+1258,2025-12-20,C035,Pokhara,Electronics,Headphones,1,3473.0,0.0,Khalti,3.0
+1259,2025-11-25,C081,Lalitpur,Electronics,Laptop,1,84376.0,0.0,eSewa,5.0
+1260,2025-11-29,C029,Kathmandu,Home,Blender,1,4071.0,0.0,Cash,4.0
+1261,2025-05-22,C120,Kathmandu,Electronics,Laptop,2,86282.0,0.1,Khalti,4.0
+1262,2025-03-14,C010,Bhaktapur,Groceries,Noodles Box,6,706.0,0.0,eSewa,2.0
+1263,2025-04-01,C071,Kathmandu,Clothing,Jacket,1,4345.0,0.0,Card,
+1264,2025-02-08,C060,Pokhara,Electronics,Headphones,2,3635.0,0.1,Cash,5.0
+1265,2025-02-21,C100,Pokhara,Groceries,Rice 25kg,1,3158.0,0.0,eSewa,4.0
+1266,2025-01-31,C107,Kathmandu,Electronics,Laptop,1,81173.0,0.1,Cash,5.0
+1267,2025-12-27,C066,Kathmandu,Clothing,Jeans,2,2948.0,0.0,Cash,5.0
+1268,2025-02-01,C076,Biratnagar,Electronics,Headphones,1,3629.0,0.1,eSewa,3.0
+1269,2025-02-26,C084,Hetauda,Electronics,Laptop,3,88544.0,0.0,Khalti,5.0
+1270,2025-11-09,C063,Kathmandu,Electronics,Smartwatch,2,11988.0,0.0,Card,3.0
+1271,2025-09-05,C023,Hetauda,Electronics,Phone,3,47054.0,0.0,Khalti,4.0
+1272,2025-10-29,C052,Lalitpur,Electronics,Phone,1,46689.0,,Khalti,3.0
+1273,2025-09-26,C029,Lalitpur,Electronics,Phone,3,46464.0,0.05,Cash,5.0
+1274,2025-11-21,C056,Bhaktapur,Home,Chair,2,6734.0,0.0,Cash,5.0
+1275,2025-09-29,C074,Bhaktapur,Home,Lamp,1,1779.0,0.0,eSewa,3.0
+1276,2025-08-11,C026,Biratnagar,Clothing,T-Shirt,3,1231.0,0.1,eSewa,4.0
+1277,2025-10-16,C030,Lalitpur,Clothing,Jacket,1,4535.0,0.0,Card,4.0
+1278,2025-07-10,C099,Lalitpur,Clothing,Jacket,1,4599.0,0.05,eSewa,5.0
+1279,2025-05-28,C046,Pokhara,Groceries,Tea Pack,2,436.0,0.1,eSewa,5.0
+1280,2025-07-19,C024,Kathmandu,Groceries,Cooking Oil,7,921.0,0.0,eSewa,3.0
+1281,2025-03-14,C086,Bhaktapur,Electronics,Smartwatch,2,12549.0,0.1,eSewa,4.0
+1282,2025-11-03,C086,Kathmandu,Electronics,Phone,1,44112.0,0.0,Cash,4.0
+1283,2025-04-22,C100,Kathmandu,Electronics,Phone,1,47188.0,0.0,Cash,4.0
+1284,2025-03-07,C092,Kathmandu,Electronics,Smartwatch,1,11854.0,0.0,Cash,4.0
+1285,2025-04-15,C120,Kathmandu,Home,Desk,1,13580.0,0.1,Khalti,2.0
+1286,2025-11-12,C069,Lalitpur,Clothing,Shoes,2,5287.0,0.05,Khalti,3.0
+1287,2025-05-21,C035,Lalitpur,Electronics,Smartwatch,2,12342.0,0.05,eSewa,4.0
+1288,2025-10-10,C104,Pokhara,Clothing,Shoes,1,5530.0,0.15,Cash,5.0
+1289,2025-11-15,C032,Kathmandu,Clothing,Shoes,2,5394.0,0.0,eSewa,3.0
+1290,2025-02-03,C035,Pokhara,Electronics,Phone,1,45488.0,0.1,Cash,3.0
+1291,2025-10-27,C100,Pokhara,Groceries,Tea Pack,4,442.0,0.1,Card,5.0
+1292,2025-05-12,C106,Bhaktapur,Electronics,Phone,3,44768.0,0.15,Cash,5.0
+1293,2025-04-03,C041,Lalitpur,Groceries,Rice 25kg,1,3316.0,0.15,eSewa,4.0
+1294,2025-10-11,C088,Lalitpur,Electronics,Headphones,3,3559.0,0.15,Cash,1.0
+1295,2025-11-27,C111,Lalitpur,Groceries,Cooking Oil,1,924.0,0.0,eSewa,4.0
+1296,2025-05-06,C096,Hetauda,Groceries,Noodles Box,6,706.0,0.1,,4.0
+1297,2025-08-31,C001,Biratnagar,Groceries,Rice 25kg,7,3357.0,0.1,eSewa,4.0
+1298,2025-05-04,C080,Lalitpur,Groceries,Tea Pack,4,438.0,0.05,Cash,3.0
+1299,2025-08-25,C021,Pokhara,Groceries,Rice 25kg,1,3124.0,0.0,Khalti,1.0
+1300,2025-09-22,C102,Kathmandu,Home,Blender,2,4029.0,0.15,eSewa,3.0
+1301,2025-09-18,C009,Hetauda,Groceries,Tea Pack,8,452.0,0.0,Card,5.0
+1302,2025-09-23,C120,Pokhara,Electronics,Laptop,3,85964.0,0.0,eSewa,4.0
+1303,2025-02-27,C022,Kathmandu,Clothing,Jeans,2,3068.0,0.05,Khalti,3.0
+1304,2025-10-12,C051,Hetauda,Clothing,Shoes,3,5409.0,0.0,Card,4.0
+1305,2025-10-08,C029,Bhaktapur,Groceries,Noodles Box,3,666.0,0.1,Card,5.0
+1306,2025-10-09,C098,Kathmandu,Clothing,Jacket,1,4560.0,0.0,Card,2.0
+1307,2025-02-01,C048,Kathmandu,Clothing,T-Shirt,3,1260.0,0.05,Cash,4.0
+1308,2025-07-10,C090,Kathmandu,Home,Lamp,1,1763.0,0.1,eSewa,4.0
+1309,2025-06-24,C009,Lalitpur,Clothing,T-Shirt,2,1162.0,0.0,Cash,4.0
+1310,2025-02-06,C055,Kathmandu,Electronics,Headphones,2,3424.0,0.1,Card,5.0
+1311,2025-04-05,C110,Hetauda,Clothing,T-Shirt,3,1191.0,0.0,Card,5.0
+1312,2025-07-07,C112,Hetauda,Clothing,Jacket,3,4388.0,0.1,Cash,3.0
+1313,2025-10-22,C026,Lalitpur,Electronics,Headphones,2,3446.0,0.15,Card,1.0
+1314,2025-04-11,C048,Lalitpur,Clothing,Jacket,3,4562.0,0.0,eSewa,3.0
+1315,2025-11-10,C050,Kathmandu,Clothing,Jacket,1,4430.0,0.05,,3.0
+1316,2025-08-21,C068,Kathmandu,Clothing,Jacket,1,4453.0,0.05,Cash,4.0
+1317,2025-10-26,C065,Bhaktapur,Clothing,Jacket,3,4293.0,0.05,Khalti,5.0
+1318,2025-07-21,C013,Kathmandu,Home,Chair,2,6772.0,0.1,Khalti,5.0
+1319,2025-08-01,C092,Kathmandu,Clothing,Shoes,2,5449.0,0.0,Card,3.0
+1320,2025-09-22,C028,Pokhara,Groceries,Noodles Box,2,688.0,0.05,Cash,4.0
+1321,2025-12-01,C038,Kathmandu,Groceries,Rice 25kg,6,3068.0,0.0,Cash,1.0
+1322,2025-07-29,C101,Pokhara,Clothing,Jacket,3,4560.0,0.0,Cash,4.0
+1323,2025-08-14,C083,Bhaktapur,Clothing,T-Shirt,3,1244.0,0.1,Card,2.0
+1324,2025-09-14,C048,Biratnagar,Clothing,Jeans,3,2862.0,0.0,Khalti,5.0
+1325,2025-10-21,C110,Lalitpur,Groceries,Cooking Oil,5,868.0,0.05,eSewa,5.0
+1326,2025-01-31,C048,Biratnagar,Home,Blender,2,4051.0,0.0,Cash,3.0
+1327,2025-08-08,C068,Pokhara,Groceries,Tea Pack,3,455.0,0.1,Khalti,
+1328,2025-07-25,C030,Biratnagar,Clothing,Jacket,1,4690.0,0.05,Card,4.0
+1329,2025-11-29,C022,Lalitpur,Home,Lamp,2,1789.0,0.0,Cash,5.0
+1330,2025-07-30,C059,Kathmandu,Clothing,Jacket,2,4430.0,0.0,Card,4.0
+1331,2025-07-19,C068,Hetauda,Home,Lamp,1,1848.0,0.0,Cash,3.0
+1332,2025-12-15,C097,Kathmandu,Electronics,Smartwatch,2,12291.0,0.15,Khalti,4.0
+1333,2025-07-11,C047,Kathmandu,Home,Chair,2,6335.0,0.05,Card,2.0
+1334,2025-03-19,C108,Kathmandu,Groceries,Noodles Box,1,676.0,0.0,eSewa,4.0
+1335,2025-04-03,C073,Pokhara,Electronics,Headphones,3,3450.0,0.1,,3.0
+1336,2025-02-10,C009,Pokhara,Home,Desk,2,14386.0,0.0,Khalti,4.0
+1337,2025-01-01,C089,Lalitpur,Electronics,Phone,2,45878.0,0.0,eSewa,5.0
+1338,2025-07-04,C069,Hetauda,Home,Blender,3,4270.0,0.0,Card,2.0
+1339,2025-10-28,C047,Kathmandu,Electronics,Laptop,3,87800.0,0.0,Cash,
+1340,2025-10-20,C057,Lalitpur,Groceries,Rice 25kg,4,3129.0,0.1,Khalti,5.0
+1341,2025-01-14,C037,Pokhara,Electronics,Phone,3,44279.0,0.1,Card,3.0
+1342,2025-08-31,C074,Biratnagar,Groceries,Tea Pack,8,429.0,0.15,Cash,4.0
+1343,2025-03-07,C069,Kathmandu,Groceries,Cooking Oil,2,933.0,0.1,Khalti,4.0
+1344,2025-12-06,C054,Kathmandu,Home,Desk,1,14115.0,0.0,Cash,4.0
+1345,2025-03-13,C035,Lalitpur,Groceries,Cooking Oil,3,882.0,0.0,Cash,5.0
+1346,2025-09-24,C048,Bhaktapur,Groceries,Tea Pack,8,431.0,0.05,Card,4.0
+1347,2025-05-19,C060,Biratnagar,Groceries,Tea Pack,3,460.0,0.15,Cash,4.0
+1348,2025-10-01,C057,Lalitpur,Clothing,Shoes,1,5637.0,0.1,Card,2.0
+1349,2025-06-25,C038,Biratnagar,Home,Lamp,1,1830.0,0.0,Cash,1.0
+1350,2025-10-26,C070,Pokhara,Electronics,Headphones,2,3396.0,0.05,Cash,2.0
+1351,2025-04-09,C028,Kathmandu,Home,Desk,3,14579.0,0.1,Cash,5.0
+1352,2025-11-26,C061,Kathmandu,Electronics,Smartwatch,1,12304.0,0.15,Cash,5.0
+1353,2025-08-02,C015,Kathmandu,Home,Desk,1,14221.0,0.1,Khalti,
+1354,2025-10-25,C057,Pokhara,Home,Chair,1,6598.0,0.0,eSewa,3.0
+1355,2025-11-14,C095,Lalitpur,Clothing,T-Shirt,2,1249.0,0.0,Card,4.0
+1356,2025-12-31,C099,Pokhara,Clothing,T-Shirt,1,1251.0,0.0,Card,5.0
+1357,2025-04-06,C084,Lalitpur,Groceries,Tea Pack,8,454.0,0.0,eSewa,4.0
+1358,2025-05-03,C090,Lalitpur,Groceries,Rice 25kg,6,3173.0,0.15,,2.0
+1359,2025-04-17,C008,Bhaktapur,Clothing,Jeans,3,2959.0,0.05,Cash,5.0
+1360,2025-04-22,C041,Bhaktapur,Home,Lamp,3,1857.0,0.0,eSewa,3.0
+1361,2025-09-06,C079,Pokhara,Groceries,Cooking Oil,2,913.0,0.0,Card,3.0
+1362,2025-12-29,C097,Pokhara,Electronics,Smartwatch,3,11493.0,0.05,eSewa,5.0
+1363,2025-12-27,C070,Lalitpur,Electronics,Smartwatch,3,11571.0,,Khalti,4.0
+1364,2025-08-13,C103,Lalitpur,Electronics,Laptop,1,88402.0,0.0,eSewa,4.0
+1365,2025-09-30,C033,Pokhara,Home,Blender,2,4361.0,0.1,Cash,4.0
+1366,2025-11-16,C019,Pokhara,Clothing,Jacket,3,4703.0,0.0,Cash,5.0
+1367,2025-12-03,C011,Bhaktapur,Groceries,Tea Pack,3,447.0,0.0,Cash,2.0
+1368,2025-03-28,C070,Lalitpur,Home,Lamp,3,1851.0,0.0,eSewa,5.0
+1369,2025-08-14,C080,Kathmandu,Clothing,Jacket,3,4648.0,0.05,Khalti,3.0
+1370,2025-11-10,C035,Pokhara,Groceries,Rice 25kg,8,3141.0,0.1,Khalti,2.0
+1371,2025-05-10,C095,Hetauda,Groceries,Rice 25kg,8,3087.0,0.1,Cash,4.0
+1372,2025-07-07,C089,Kathmandu,Clothing,Shoes,2,5773.0,0.0,eSewa,4.0
+1373,2025-12-25,C044,Biratnagar,Clothing,Jacket,1,4289.0,0.15,Card,3.0
+1374,2025-12-25,C029,Kathmandu,Clothing,T-Shirt,1,1212.0,0.1,eSewa,4.0
+1375,2025-11-26,C090,Lalitpur,Electronics,Headphones,1,3553.0,0.0,Card,4.0
+1376,2025-11-03,C081,Pokhara,Electronics,Smartwatch,2,12218.0,0.0,Cash,4.0
+1377,2025-04-25,C021,Kathmandu,Groceries,Noodles Box,2,683.0,0.0,Cash,5.0
+1378,2025-05-17,C031,Hetauda,Clothing,Jacket,3,4600.0,0.1,Khalti,5.0
+1379,2025-08-22,C059,Pokhara,Clothing,Shoes,3,5344.0,,Card,4.0
+1380,2025-08-27,C062,Hetauda,Home,Desk,3,14461.0,0.0,Card,4.0
+1381,2025-08-04,C020,Kathmandu,Home,Lamp,1,1749.0,0.1,Card,4.0
+1382,2025-09-29,C114,Biratnagar,Groceries,Tea Pack,1,459.0,0.1,Card,4.0
+1383,2025-06-23,C047,Hetauda,Groceries,Noodles Box,4,720.0,0.05,Khalti,2.0
+1384,2025-10-24,C046,Lalitpur,Clothing,T-Shirt,1,1163.0,,Cash,
+1385,2025-05-23,C008,Kathmandu,Clothing,Jacket,2,4382.0,0.0,Cash,3.0
+1386,2025-05-21,C106,Bhaktapur,Groceries,Noodles Box,5,720.0,0.1,eSewa,4.0
+1387,2025-02-24,C029,Lalitpur,Home,Blender,3,4026.0,0.0,Card,5.0
+1388,2025-03-22,C119,Hetauda,Groceries,Noodles Box,7,678.0,0.0,Cash,4.0
+1389,2025-11-14,C060,Pokhara,Electronics,Smartwatch,2,11947.0,0.15,Cash,4.0
+1390,2025-07-10,C105,Kathmandu,Groceries,Noodles Box,3,730.0,0.0,Cash,4.0
+1391,2025-04-08,C022,Kathmandu,Home,Chair,2,6540.0,0.0,Cash,4.0
+1392,2025-10-26,C020,Bhaktapur,Electronics,Laptop,3,84045.0,0.05,Cash,4.0
+1393,2025-08-24,C097,Hetauda,Home,Desk,2,14670.0,0.0,Cash,4.0
+1394,2025-01-10,C099,Kathmandu,Home,Lamp,2,1793.0,0.0,eSewa,5.0
+1395,2025-05-15,C066,Bhaktapur,Electronics,Phone,1,44702.0,0.05,Khalti,2.0
+1396,2025-03-17,C004,Hetauda,Clothing,Jeans,2,2973.0,0.1,Khalti,4.0
+1397,2025-10-04,C114,Kathmandu,Groceries,Noodles Box,6,687.0,0.1,Card,4.0
+1398,2025-04-28,C048,Kathmandu,Clothing,T-Shirt,2,1179.0,0.0,,5.0
+1399,2025-01-28,C113,Bhaktapur,Clothing,T-Shirt,3,1223.0,0.05,Khalti,5.0
+1400,2025-01-24,C105,Lalitpur,Clothing,Jeans,3,2862.0,0.1,eSewa,5.0
+1401,2025-09-05,C103,Kathmandu,Clothing,Jacket,2,4582.0,0.0,Card,4.0
+1402,2025-01-10,C083,Biratnagar,Groceries,Cooking Oil,2,873.0,0.0,Cash,3.0
+1403,2025-11-14,C081,Lalitpur,Groceries,Cooking Oil,1,890.0,0.0,Cash,4.0
+1404,2025-03-08,C064,Hetauda,Electronics,Headphones,2,3376.0,0.05,Card,5.0
+1405,2025-09-16,C003,Hetauda,Groceries,Tea Pack,7,452.0,0.0,Card,5.0
+1406,2025-07-09,C047,Biratnagar,Groceries,Noodles Box,1,716.0,0.1,Cash,5.0
+1407,2025-07-08,C088,Lalitpur,Clothing,T-Shirt,3,1183.0,0.15,Khalti,3.0
+1408,2025-01-31,C098,Kathmandu,Groceries,Cooking Oil,5,870.0,0.0,eSewa,5.0
+1409,2025-11-04,C068,Lalitpur,Electronics,Phone,1,43769.0,0.05,eSewa,5.0
+1410,2025-11-23,C086,Kathmandu,Groceries,Rice 25kg,6,3302.0,0.0,Cash,4.0
+1411,2025-01-05,C003,Bhaktapur,Home,Desk,3,13675.0,0.0,eSewa,4.0
+1412,2025-03-18,C057,Kathmandu,Home,Lamp,1,1849.0,0.1,eSewa,4.0
+1413,2025-11-26,C061,Lalitpur,Electronics,Smartwatch,3,11797.0,0.0,Cash,4.0
+1414,2025-08-23,C108,Kathmandu,Groceries,Cooking Oil,2,872.0,0.15,eSewa,3.0
+1415,2025-03-05,C038,Kathmandu,Electronics,Phone,2,46023.0,0.05,eSewa,2.0
+1416,2025-03-28,C028,Kathmandu,Electronics,Phone,2,44858.0,0.0,eSewa,5.0
+1417,2025-10-05,C043,Lalitpur,Electronics,Headphones,2,3336.0,0.0,Cash,5.0
+1418,2025-10-18,C021,Biratnagar,Groceries,Tea Pack,4,471.0,0.0,Khalti,5.0
+1419,2025-09-13,C068,Kathmandu,Electronics,Phone,1,43415.0,0.1,Card,
+1420,2025-12-12,C078,Biratnagar,Groceries,Tea Pack,2,443.0,0.05,Cash,2.0
+1421,2025-07-30,C097,Biratnagar,Home,Chair,2,6425.0,0.0,Cash,3.0
+1422,2025-05-08,C117,Pokhara,Electronics,Smartwatch,3,11987.0,0.05,Cash,
+1423,2025-07-23,C009,Bhaktapur,Electronics,Laptop,2,87426.0,0.05,Cash,4.0
+1424,2025-06-03,C030,Pokhara,Electronics,Smartwatch,1,11407.0,0.1,Card,5.0
+1425,2025-04-06,C037,Kathmandu,Home,Chair,1,6781.0,0.0,,3.0
+1426,2025-01-20,C030,Lalitpur,Groceries,Cooking Oil,4,913.0,0.0,Cash,4.0
+1427,2025-05-31,C100,Kathmandu,Electronics,Laptop,2,88831.0,0.0,Khalti,5.0
+1428,2025-10-16,C017,Hetauda,Groceries,Tea Pack,1,464.0,0.0,Cash,3.0
+1429,2025-01-08,C004,Hetauda,Electronics,Smartwatch,2,12513.0,0.0,eSewa,5.0
+1430,2025-07-07,C104,Biratnagar,Groceries,Tea Pack,5,455.0,0.0,Khalti,4.0
+1431,2025-10-01,C116,Lalitpur,Groceries,Rice 25kg,1,3154.0,0.0,eSewa,1.0
+1432,2025-09-18,C028,Lalitpur,Groceries,Cooking Oil,2,895.0,0.0,eSewa,1.0
+1433,2025-10-29,C040,Hetauda,Home,Lamp,3,1828.0,0.0,eSewa,5.0
+1434,2025-11-06,C061,Kathmandu,Groceries,Tea Pack,6,447.0,0.15,Cash,4.0
+1435,2025-10-16,C064,Kathmandu,Electronics,Phone,2,46043.0,0.05,Cash,5.0
+1436,2025-02-13,C119,Lalitpur,Electronics,Headphones,2,3357.0,0.0,Card,5.0
+1437,2025-07-22,C049,Pokhara,Electronics,Headphones,1,3615.0,0.05,Cash,4.0
+1438,2025-09-15,C002,Pokhara,Clothing,Jeans,2,2911.0,0.0,Card,5.0
+1439,2025-04-15,C051,Kathmandu,Home,Blender,2,4386.0,,Cash,5.0
+1440,2025-01-19,C067,Lalitpur,Home,Lamp,1,1738.0,0.05,Khalti,3.0
+1441,2025-04-06,C063,Kathmandu,Groceries,Tea Pack,4,433.0,0.0,Khalti,5.0
+1442,2025-07-13,C062,Kathmandu,Electronics,Laptop,2,87651.0,0.15,eSewa,3.0
+1443,2025-06-26,C111,Kathmandu,Home,Lamp,1,1857.0,0.1,eSewa,3.0
+1444,2025-03-17,C097,Pokhara,Electronics,Laptop,2,87029.0,0.1,Cash,4.0
+1445,2025-11-09,C031,Hetauda,Clothing,Jeans,3,3138.0,0.0,Cash,5.0
+1446,2025-11-30,C043,Pokhara,Home,Blender,1,4104.0,0.0,eSewa,1.0
+1447,2025-03-27,C081,Bhaktapur,Groceries,Noodles Box,4,723.0,0.05,eSewa,4.0
+1448,2025-12-01,C050,Biratnagar,Home,Desk,2,13793.0,0.0,Card,4.0
+1449,2025-01-08,C052,Pokhara,Electronics,Smartwatch,3,12045.0,0.05,Card,2.0
+1450,2025-11-30,C021,Biratnagar,Home,Lamp,1,1790.0,0.1,Card,5.0
+1451,2025-12-11,C031,Bhaktapur,Electronics,Smartwatch,3,11407.0,0.0,Cash,5.0
+1452,2025-01-06,C089,Lalitpur,Groceries,Noodles Box,7,705.0,0.0,Cash,2.0
+1453,2025-10-27,C102,Kathmandu,Home,Lamp,3,1845.0,0.0,Card,3.0
+1454,2025-12-19,C095,Kathmandu,Electronics,Phone,3,43535.0,0.0,eSewa,5.0
+1455,2025-11-26,C037,Hetauda,Electronics,Smartwatch,1,12518.0,0.05,Khalti,3.0
+1456,2025-12-19,C017,Biratnagar,Electronics,Phone,1,45137.0,0.1,Card,
+1457,2025-08-23,C020,Hetauda,Groceries,Noodles Box,8,677.0,0.0,eSewa,5.0
+1458,2025-02-03,C048,Hetauda,Clothing,Shoes,2,5580.0,0.1,eSewa,5.0
+1459,2025-11-14,C063,Kathmandu,Groceries,Tea Pack,4,436.0,0.05,Cash,4.0
+1460,2025-09-19,C108,Biratnagar,Home,Lamp,2,1721.0,0.1,,4.0
+1461,2025-09-19,C108,Pokhara,Home,Chair,1,6620.0,0.0,Card,5.0
+1462,2025-06-27,C001,Biratnagar,Electronics,Laptop,1,81691.0,0.1,eSewa,4.0
+1463,2025-09-01,C085,Kathmandu,Groceries,Tea Pack,6,432.0,,Cash,4.0
+1464,2025-03-07,C036,Kathmandu,Clothing,Jeans,3,3072.0,0.0,Khalti,5.0
+1465,2025-10-22,C024,Biratnagar,Home,Chair,1,6211.0,0.05,Khalti,4.0
+1466,2025-02-01,C067,Biratnagar,Home,Lamp,2,1856.0,0.1,Cash,4.0
+1467,2025-10-19,C005,Lalitpur,Home,Chair,2,6692.0,0.0,Cash,4.0
+1468,2025-11-14,C041,Pokhara,Groceries,Cooking Oil,7,868.0,0.1,Cash,4.0
+1469,2025-07-21,C067,Pokhara,Electronics,Laptop,3,85156.0,0.15,eSewa,4.0
+1470,2025-08-06,C033,Hetauda,Clothing,Jacket,3,4318.0,0.1,eSewa,4.0
+1471,2025-05-14,C072,Pokhara,Clothing,Shoes,2,5573.0,0.0,Cash,4.0
+1472,2025-12-18,C056,Pokhara,Clothing,Jacket,3,4303.0,0.05,eSewa,5.0
+1473,2025-10-20,C096,Lalitpur,Electronics,Phone,3,47000.0,0.15,Card,4.0
+1474,2025-06-07,C022,Pokhara,Electronics,Laptop,3,82516.0,0.05,Card,1.0
+1475,2025-03-16,C007,Lalitpur,Clothing,Jacket,1,4582.0,0.0,Card,3.0
+1476,2025-04-04,C064,Pokhara,Clothing,T-Shirt,1,1155.0,0.0,,3.0
+1477,2025-07-17,C031,Biratnagar,Clothing,Jeans,2,2913.0,0.1,Card,5.0
+1478,2025-12-07,C085,Hetauda,Home,Lamp,1,1791.0,0.0,Cash,4.0
+1479,2025-10-20,C012,Hetauda,Home,Lamp,1,1813.0,0.0,Card,3.0
+1480,2025-04-02,C070,Lalitpur,Clothing,Jacket,2,4724.0,0.0,Khalti,5.0
+1481,2025-11-16,C119,Pokhara,Clothing,Jeans,2,2858.0,0.1,Card,1.0
+1482,2025-06-11,C012,Bhaktapur,Electronics,Smartwatch,1,11400.0,0.0,Khalti,3.0
+1483,2025-11-14,C037,,Home,Lamp,1,1773.0,0.1,eSewa,5.0
+1484,2025-04-13,C102,Lalitpur,Clothing,T-Shirt,1,1184.0,0.1,eSewa,4.0
+1485,2025-09-21,C065,Bhaktapur,Electronics,Phone,2,46727.0,0.15,Cash,5.0
+1486,2025-11-30,C021,Bhaktapur,Clothing,T-Shirt,3,1250.0,0.1,eSewa,5.0
+1487,2025-04-20,C026,Bhaktapur,Clothing,Jacket,2,4671.0,0.0,Cash,5.0
+1488,2025-10-12,C092,,Electronics,Laptop,1,81967.0,0.05,Cash,2.0
+1489,2025-12-26,C104,Kathmandu,Home,Desk,2,13877.0,0.0,Cash,5.0
+1490,2025-03-06,C044,Lalitpur,Home,Chair,1,6660.0,0.15,Cash,5.0
+1491,2025-02-07,C057,Lalitpur,Home,Chair,1,6378.0,0.0,Khalti,3.0
+1492,2025-10-08,C094,Kathmandu,Home,Chair,1,6606.0,0.05,Khalti,5.0
+1493,2025-05-25,C022,Biratnagar,Home,Blender,2,4090.0,0.1,eSewa,4.0
+1494,2025-01-31,C025,Lalitpur,Clothing,Jeans,2,2947.0,0.0,Cash,5.0
+1495,2025-07-22,C093,Kathmandu,Groceries,Tea Pack,3,466.0,0.1,Khalti,4.0
+1496,2025-10-25,C023,Biratnagar,Clothing,Jacket,2,4388.0,0.0,eSewa,4.0
+1497,2025-05-02,C093,Bhaktapur,Clothing,Shoes,2,5755.0,0.0,Cash,3.0
+1498,2025-05-23,C060,Biratnagar,Home,Blender,3,4119.0,0.0,Card,5.0
+1499,2025-11-13,C119,Pokhara,Clothing,Jacket,3,4286.0,0.0,eSewa,4.0
+1500,2025-08-10,C004,Biratnagar,Clothing,Shoes,1,5365.0,0.05,Cash,1.0
+1501,2025-11-13,C114,Pokhara,Home,Desk,3,13540.0,0.15,Card,1.0
+1502,2025-07-10,C028,Lalitpur,Groceries,Rice 25kg,3,3202.0,0.0,eSewa,5.0
+1503,2025-12-11,C005,Kathmandu,Groceries,Noodles Box,3,673.0,0.05,Cash,3.0
+1504,2025-10-03,C087,Lalitpur,Clothing,Jacket,2,4557.0,0.1,Card,4.0
+1505,2025-02-19,C064,Bhaktapur,Clothing,Jacket,1,4669.0,0.1,,4.0
+1506,2025-11-22,C101,Lalitpur,Groceries,Rice 25kg,2,3156.0,0.0,eSewa,3.0
+1507,2025-07-28,C014,Lalitpur,Clothing,T-Shirt,1,1160.0,,Khalti,4.0
+1508,2025-03-02,C010,Biratnagar,Groceries,Cooking Oil,5,891.0,0.0,eSewa,3.0
+1509,2025-03-07,C069,Bhaktapur,Clothing,T-Shirt,3,1234.0,0.05,eSewa,5.0
+1510,2025-10-10,C106,Kathmandu,Electronics,Laptop,3,85778.0,0.05,eSewa,5.0
+1511,2025-01-21,C049,Hetauda,Electronics,Laptop,1,81610.0,0.1,eSewa,3.0
+1512,2025-05-03,C096,Bhaktapur,Groceries,Noodles Box,1,703.0,0.0,Card,4.0
+1513,2025-03-01,C109,Hetauda,Electronics,Smartwatch,2,11962.0,0.0,Cash,4.0
+1514,2025-07-07,C105,Hetauda,Clothing,Shoes,2,5405.0,0.1,eSewa,5.0
+1515,2025-06-26,C062,Hetauda,Clothing,Jacket,2,4325.0,0.0,eSewa,4.0
+1516,2025-08-11,C084,Biratnagar,Electronics,Smartwatch,3,12577.0,0.0,,4.0
+1517,2025-04-30,C064,Lalitpur,Clothing,Jeans,2,2903.0,,,5.0
+1518,2025-01-14,C081,Kathmandu,Home,Desk,1,13570.0,0.05,eSewa,3.0
+1519,2025-09-19,C069,Lalitpur,Electronics,Laptop,3,81987.0,0.0,Card,4.0
+1520,2025-06-09,C064,Biratnagar,Groceries,Noodles Box,3,705.0,0.0,Cash,2.0
+1521,2025-10-03,C053,Lalitpur,Groceries,Tea Pack,5,447.0,0.15,Cash,4.0
+1522,2025-02-16,C079,Biratnagar,Clothing,Jacket,2,4387.0,0.0,Card,
+1523,2025-01-06,C091,Kathmandu,Electronics,Laptop,3,84400.0,0.0,Card,5.0
+1524,2025-04-16,C111,Pokhara,Home,Chair,2,6613.0,0.0,Cash,4.0
+1525,2025-07-14,C074,Lalitpur,Electronics,Laptop,2,83144.0,0.0,Cash,2.0
+1526,2025-06-17,C013,Pokhara,Clothing,T-Shirt,3,1250.0,0.15,Cash,5.0
+1527,2025-11-06,C071,Kathmandu,Groceries,Tea Pack,5,441.0,0.0,eSewa,5.0
+1528,2025-06-10,C038,Kathmandu,Groceries,Noodles Box,7,679.0,0.0,eSewa,4.0
+1529,2025-08-14,C004,Biratnagar,Groceries,Rice 25kg,8,3345.0,0.05,Card,5.0
+1530,2025-09-10,C009,Lalitpur,Clothing,Jeans,2,3093.0,0.0,Cash,3.0
+1531,2025-01-10,C071,Kathmandu,Home,Blender,3,4134.0,0.0,Cash,4.0
+1532,2025-08-08,C114,Kathmandu,Home,Blender,1,4343.0,0.15,Cash,1.0
+1533,2025-05-27,C061,Pokhara,Clothing,Shoes,2,5510.0,0.1,Card,3.0
+1534,2025-06-29,C054,Kathmandu,Home,Lamp,2,1772.0,0.0,Cash,5.0
+1535,2025-02-12,C011,Bhaktapur,Electronics,Smartwatch,1,12408.0,0.0,Cash,5.0
+1536,2025-10-31,C082,Biratnagar,Electronics,Smartwatch,2,12303.0,0.0,Khalti,3.0
+1537,2025-12-07,C007,Kathmandu,Clothing,T-Shirt,3,1176.0,0.0,Card,2.0
+1538,2025-01-10,C101,Lalitpur,Electronics,Phone,1,45480.0,0.05,eSewa,5.0
+1539,2025-09-14,C098,Kathmandu,Electronics,Headphones,2,3454.0,0.05,Cash,2.0
+1540,2025-10-27,C119,Pokhara,Groceries,Tea Pack,7,428.0,0.1,Cash,
+1541,2025-05-02,C035,Hetauda,Groceries,Tea Pack,5,471.0,0.1,Khalti,
+1542,2025-11-01,C020,Lalitpur,Home,Blender,2,4221.0,0.0,Card,1.0
+1543,2025-09-27,C036,Hetauda,Groceries,Noodles Box,4,707.0,0.15,eSewa,3.0
+1544,2025-12-01,C096,Kathmandu,Groceries,Tea Pack,4,454.0,0.05,Khalti,5.0
+1545,2025-12-23,C027,Pokhara,Electronics,Smartwatch,2,12061.0,0.0,eSewa,3.0
+1546,2025-01-19,C107,,Clothing,T-Shirt,1,1175.0,0.1,Cash,4.0
+1547,2025-07-09,C019,Lalitpur,Clothing,Shoes,1,5759.0,0.0,Card,
+1548,2025-08-22,C006,Hetauda,Electronics,Headphones,2,3543.0,0.05,Cash,4.0
+1549,2025-03-04,C027,Kathmandu,Groceries,Tea Pack,1,458.0,0.1,Cash,5.0
+1550,2025-05-24,C091,Biratnagar,Clothing,Jacket,1,4480.0,0.0,Cash,4.0
+1551,2025-12-26,C073,Biratnagar,Clothing,Jeans,3,2936.0,0.1,Khalti,4.0
+1552,2025-01-07,C043,Lalitpur,Electronics,Phone,1,43040.0,0.0,eSewa,4.0
+1553,2025-07-12,C079,Pokhara,Electronics,Laptop,2,83727.0,0.1,Cash,5.0
+1554,2025-11-12,C078,Lalitpur,Groceries,Rice 25kg,4,3096.0,,Cash,5.0
+1555,2025-05-18,C067,Kathmandu,Electronics,Smartwatch,2,12195.0,0.0,eSewa,5.0
+1556,2025-07-24,C062,Biratnagar,Electronics,Laptop,1,88222.0,0.0,Khalti,2.0
+1557,2025-12-22,C013,Lalitpur,Clothing,Shoes,3,5392.0,0.1,Cash,4.0
+1558,2025-07-22,C032,Hetauda,Clothing,Shoes,1,5408.0,0.0,Cash,5.0
+1559,2025-02-25,C064,Lalitpur,Home,Lamp,3,1831.0,0.1,Khalti,3.0
+1560,2025-01-23,C017,Lalitpur,Clothing,Jeans,2,2895.0,0.0,Khalti,5.0
+1561,2025-12-08,C058,Bhaktapur,Electronics,Headphones,2,3650.0,0.0,Khalti,3.0
+1562,2025-04-24,C015,Lalitpur,Electronics,Phone,1,44387.0,0.0,Cash,3.0
+1563,2025-08-03,C095,Hetauda,Groceries,Cooking Oil,8,864.0,0.0,Cash,5.0
+1564,2025-02-08,C013,Kathmandu,Home,Chair,3,6289.0,0.15,Card,
+1565,2025-06-30,C012,Hetauda,Home,Chair,3,6781.0,0.0,Cash,4.0
+1566,2025-12-02,C077,Biratnagar,Home,Chair,3,6336.0,0.05,Khalti,4.0
+1567,2025-08-03,C027,Biratnagar,Groceries,Noodles Box,7,711.0,0.05,Cash,5.0
+1568,2025-12-19,C043,Lalitpur,Electronics,Headphones,2,3380.0,0.05,eSewa,4.0
+1569,2025-04-21,C038,Biratnagar,Clothing,T-Shirt,2,1163.0,0.05,Khalti,4.0
+1570,2025-08-03,C026,Pokhara,Clothing,Shoes,3,5709.0,0.1,Khalti,5.0
+1571,2025-11-16,C092,Biratnagar,Clothing,Shoes,3,5306.0,,eSewa,4.0
+1572,2025-07-10,C084,Kathmandu,Groceries,Noodles Box,2,666.0,0.05,Khalti,5.0
+1573,2025-04-30,C029,Pokhara,Clothing,Jeans,1,3000.0,0.05,Cash,5.0
+1574,2025-11-15,C083,Pokhara,Groceries,Tea Pack,8,466.0,0.05,Card,4.0
+1575,2025-06-16,C086,Pokhara,Groceries,Noodles Box,8,688.0,0.0,Cash,5.0
+1576,2025-08-15,C065,Pokhara,Clothing,T-Shirt,3,1155.0,0.05,Khalti,4.0
+1577,2025-12-22,C070,Biratnagar,Groceries,Tea Pack,5,472.0,0.0,Khalti,1.0
+1578,2025-03-21,C113,Kathmandu,Home,Chair,1,6615.0,0.1,Cash,3.0
+1579,2025-05-09,C055,Bhaktapur,Groceries,Noodles Box,8,725.0,0.15,Cash,4.0
+1580,2025-01-14,C047,Kathmandu,Clothing,Jeans,3,3076.0,0.15,Card,3.0
+1581,2025-06-16,C065,Biratnagar,Clothing,T-Shirt,2,1224.0,0.1,Cash,4.0
+1582,2025-03-27,C101,Biratnagar,Clothing,T-Shirt,2,1186.0,0.05,eSewa,4.0
+1583,2025-10-09,C086,Pokhara,Electronics,Phone,3,44210.0,0.1,Cash,4.0
+1584,2025-03-19,C010,Bhaktapur,Clothing,Jeans,1,3065.0,0.0,eSewa,1.0
+1585,2025-10-08,C056,Hetauda,Groceries,Tea Pack,2,460.0,0.0,eSewa,5.0
+1586,2025-04-23,C089,Biratnagar,Home,Desk,1,14631.0,0.0,Card,4.0
+1587,2025-06-01,C027,Pokhara,Electronics,Phone,3,45309.0,0.0,Cash,2.0
+1588,2025-05-29,C119,Lalitpur,Clothing,T-Shirt,3,1175.0,0.15,Khalti,4.0
+1589,2025-10-17,C097,Biratnagar,Electronics,Smartwatch,2,11987.0,0.1,eSewa,4.0
+1590,2025-07-18,C102,Kathmandu,Electronics,Phone,1,45512.0,0.05,Card,4.0
+1591,2025-06-03,C010,Biratnagar,Groceries,Rice 25kg,4,3177.0,0.0,Card,
+1592,2025-11-15,C070,Pokhara,Clothing,T-Shirt,1,1235.0,0.05,Khalti,1.0
+1593,2025-09-01,C064,Biratnagar,Clothing,Jeans,3,3025.0,0.0,eSewa,5.0
+1594,2025-04-02,C076,Kathmandu,Home,Lamp,1,1712.0,0.1,,4.0
+1595,2025-11-25,C103,Kathmandu,Electronics,Phone,2,45314.0,0.15,eSewa,2.0
+1596,2025-05-26,C043,Hetauda,Clothing,Jacket,2,4560.0,0.0,Khalti,5.0
+1597,2025-01-17,C065,Biratnagar,Home,Desk,3,14581.0,0.0,Cash,4.0
+1598,2025-07-30,C082,Hetauda,Home,Desk,3,13879.0,0.0,eSewa,4.0
+1599,2025-02-22,C091,Hetauda,Groceries,Noodles Box,3,705.0,0.0,Card,4.0
+1600,2025-04-12,C093,Pokhara,Home,Chair,3,6484.0,0.0,eSewa,4.0
+1601,2025-10-23,C041,Kathmandu,Clothing,Shoes,2,5517.0,0.0,Khalti,4.0
+1602,2025-02-25,C120,Kathmandu,Groceries,Rice 25kg,4,3062.0,0.0,Khalti,2.0
+1603,2025-11-05,C002,Lalitpur,Groceries,Noodles Box,3,728.0,0.0,Card,3.0
+1604,2025-12-05,C060,Kathmandu,Home,Desk,1,14575.0,0.0,eSewa,5.0
+1605,2025-09-16,C074,Hetauda,Groceries,Noodles Box,2,703.0,0.1,Khalti,4.0
+1606,2025-10-15,C008,Kathmandu,Groceries,Noodles Box,8,704.0,0.0,Khalti,4.0
+1607,2025-10-16,C055,Kathmandu,Groceries,Cooking Oil,3,860.0,0.1,eSewa,3.0
+1608,2025-12-28,C072,Kathmandu,Electronics,Phone,2,45441.0,0.0,Cash,5.0
+1609,2025-05-26,C073,Kathmandu,Home,Desk,2,13901.0,0.0,Cash,3.0
+1610,2025-03-11,C015,Kathmandu,Clothing,Shoes,3,5615.0,0.0,Khalti,3.0
+1611,2025-08-10,C034,Bhaktapur,Home,Blender,3,4010.0,0.1,eSewa,3.0
+1612,2025-08-16,C030,Pokhara,Home,Blender,3,4289.0,0.0,eSewa,5.0
+1613,2025-03-17,C077,Lalitpur,Groceries,Rice 25kg,4,3132.0,0.05,eSewa,4.0
+1614,2025-09-19,C040,Hetauda,Groceries,Cooking Oil,5,914.0,0.0,Card,2.0
+1615,2025-01-07,C069,Lalitpur,Clothing,Jacket,3,4557.0,0.15,Card,2.0
+1616,2025-12-01,C088,Bhaktapur,Home,Desk,2,13618.0,0.0,eSewa,4.0
+1617,2025-04-23,C096,Pokhara,Home,Blender,2,4175.0,0.0,Cash,4.0
+1618,2025-01-17,C023,Kathmandu,Clothing,Jacket,2,4651.0,0.1,eSewa,4.0
+1619,2025-02-16,C109,Pokhara,Electronics,Headphones,2,3537.0,0.0,eSewa,3.0
+1620,2025-04-13,C020,Hetauda,Electronics,Smartwatch,2,11482.0,0.0,eSewa,5.0
+1621,2025-04-27,C003,Lalitpur,Groceries,Noodles Box,1,696.0,0.1,Cash,5.0
+1622,2025-01-14,C006,Kathmandu,Clothing,T-Shirt,2,1177.0,0.0,eSewa,4.0
+1623,2025-04-30,C025,Pokhara,Groceries,Rice 25kg,8,3245.0,0.0,Cash,3.0
+1624,2025-03-24,C105,Biratnagar,Clothing,Shoes,3,5563.0,0.0,Cash,4.0
+1625,2025-06-11,C025,Bhaktapur,Groceries,Noodles Box,2,666.0,0.0,,3.0
+1626,2025-06-14,C084,Lalitpur,Clothing,Jeans,2,3032.0,0.15,Cash,1.0
+1627,2025-05-25,C051,Hetauda,Groceries,Noodles Box,7,716.0,0.05,Khalti,3.0
+1628,2025-05-20,C005,Bhaktapur,Electronics,Laptop,3,87284.0,0.05,Khalti,5.0
+1629,2025-02-08,C054,Lalitpur,Home,Desk,2,13383.0,0.0,Cash,4.0
+1630,2025-01-11,C004,Kathmandu,Groceries,Rice 25kg,1,3137.0,0.05,eSewa,5.0
+1631,2025-03-28,C058,Kathmandu,Groceries,Noodles Box,4,694.0,,Card,4.0
+1632,2025-10-25,C068,Hetauda,Groceries,Cooking Oil,5,871.0,0.0,eSewa,4.0
+1633,2025-12-28,C063,Lalitpur,Electronics,Smartwatch,1,11905.0,0.1,Khalti,1.0
+1634,2025-12-01,C034,Pokhara,Clothing,Jeans,1,2871.0,0.05,eSewa,4.0
+1635,2025-08-03,C092,Lalitpur,Electronics,Laptop,3,81712.0,0.1,Cash,2.0
+1636,2025-08-15,C072,Kathmandu,Electronics,Laptop,2,86434.0,0.0,Cash,4.0
+1637,2025-05-15,C031,Biratnagar,Home,Chair,3,6346.0,0.0,Card,3.0
+1638,2025-10-29,C053,Kathmandu,Home,Desk,2,14296.0,0.1,Khalti,4.0
+1639,2025-10-27,C014,Biratnagar,Groceries,Rice 25kg,7,3055.0,0.1,eSewa,4.0
+1640,2025-11-13,C111,Lalitpur,Groceries,Noodles Box,4,704.0,0.0,Card,1.0
+1641,2025-11-24,C091,Kathmandu,Home,Lamp,2,1780.0,0.0,Cash,3.0
+1642,2025-07-05,C035,Kathmandu,Groceries,Tea Pack,7,463.0,0.1,Khalti,5.0
+1643,2025-10-27,C081,Biratnagar,Electronics,Laptop,2,87414.0,0.0,Cash,2.0
+1644,2025-11-05,C082,Kathmandu,Electronics,Phone,1,44440.0,0.0,eSewa,3.0
+1645,2025-05-12,C074,Kathmandu,Home,Chair,2,6580.0,0.05,eSewa,3.0
+1646,2025-12-01,C007,Biratnagar,Groceries,Rice 25kg,5,3113.0,,Cash,4.0
+1647,2025-02-10,C106,Pokhara,Electronics,Headphones,2,3528.0,0.0,Cash,4.0
+1648,2025-12-29,C115,Pokhara,Clothing,Shoes,3,5270.0,0.0,Card,3.0
+1649,2025-10-28,C117,Kathmandu,Home,Blender,3,4173.0,0.15,Cash,4.0
+1650,2025-02-09,C118,Biratnagar,Electronics,Phone,2,43572.0,0.0,eSewa,4.0
+1651,2025-10-04,C112,Kathmandu,Clothing,Shoes,1,5711.0,0.05,eSewa,
+1652,2025-01-15,C089,Kathmandu,Groceries,Noodles Box,5,696.0,0.15,Cash,5.0
+1653,2025-10-28,C007,Pokhara,Home,Blender,3,4238.0,0.05,Card,5.0
+1654,2025-11-03,C056,Kathmandu,Electronics,Phone,1,44372.0,0.05,Cash,2.0
+1655,2025-09-14,C030,,Groceries,Noodles Box,1,685.0,0.05,Cash,3.0
+1656,2025-11-16,C027,,Clothing,Jeans,2,2911.0,0.0,eSewa,3.0
+1657,2025-02-11,C100,Kathmandu,Groceries,Rice 25kg,4,3332.0,0.05,eSewa,3.0
+1658,2025-04-28,C098,Pokhara,Clothing,T-Shirt,3,1236.0,0.15,eSewa,4.0
+1659,2025-06-26,C063,Hetauda,Home,Desk,3,13487.0,0.1,Cash,
+1660,2025-01-19,C089,Kathmandu,Clothing,Jacket,3,4611.0,0.0,eSewa,4.0
+1661,2025-07-10,C016,Kathmandu,Clothing,T-Shirt,1,1190.0,0.0,Card,3.0
+1662,2025-04-23,C027,Hetauda,Groceries,Noodles Box,1,666.0,0.1,Khalti,3.0
+1663,2025-06-17,C104,Hetauda,Electronics,Laptop,1,85241.0,0.0,eSewa,5.0
+1664,2025-07-01,C055,Bhaktapur,Electronics,Phone,1,43335.0,0.1,Khalti,5.0
+1665,2025-11-20,C066,Kathmandu,Clothing,Jacket,1,4369.0,0.0,Cash,2.0
+1666,2025-04-26,C056,Pokhara,Home,Desk,3,14274.0,0.1,Card,4.0
+1667,2025-11-23,C025,Kathmandu,Groceries,Rice 25kg,8,3122.0,0.1,eSewa,
+1668,2025-07-01,C100,Kathmandu,Groceries,Noodles Box,4,727.0,0.0,Card,4.0
+1669,2025-05-20,C091,Pokhara,Clothing,Jacket,1,4571.0,0.0,eSewa,4.0
+1670,2025-08-03,C083,Lalitpur,Clothing,Shoes,1,5683.0,0.1,Card,5.0
+1671,2025-06-27,C043,Pokhara,Electronics,Smartwatch,3,12138.0,0.0,Khalti,2.0
+1672,2025-04-20,C078,Lalitpur,Home,Blender,3,4355.0,0.0,Cash,3.0
+1673,2025-08-03,C115,Kathmandu,Groceries,Noodles Box,3,690.0,0.05,Khalti,5.0
+1674,2025-03-06,C078,Pokhara,Home,Lamp,1,1809.0,0.0,Card,3.0
+1675,2025-05-30,C060,Biratnagar,Home,Blender,2,4207.0,0.05,Card,2.0
+1676,2025-08-30,C033,Hetauda,Clothing,Jeans,1,3121.0,0.0,Card,5.0
+1677,2025-06-26,C063,Pokhara,Groceries,Noodles Box,7,677.0,0.0,Cash,5.0
+1678,2025-11-08,C045,Lalitpur,Clothing,Shoes,1,5543.0,0.1,Khalti,4.0
+1679,2025-04-20,C074,Kathmandu,Electronics,Headphones,3,3589.0,0.0,Khalti,5.0
+1680,2025-12-19,C006,Kathmandu,Clothing,T-Shirt,1,1184.0,0.0,Khalti,4.0
+1681,2025-10-31,C023,Bhaktapur,Electronics,Laptop,1,88124.0,0.05,Khalti,2.0
+1682,2025-12-18,C095,Kathmandu,Electronics,Laptop,3,83921.0,0.1,eSewa,4.0
+1683,2025-11-12,C046,Pokhara,Electronics,Phone,2,43530.0,0.05,Card,5.0
+1684,2025-03-02,C052,Lalitpur,Clothing,Shoes,2,5546.0,0.1,Khalti,5.0
+1685,2025-08-13,C066,Kathmandu,Home,Desk,2,13889.0,0.0,Cash,3.0
+1686,2025-03-14,C053,Kathmandu,Clothing,T-Shirt,1,1142.0,0.0,eSewa,2.0
+1687,2025-11-07,C092,Pokhara,Clothing,Jacket,3,4306.0,0.15,Card,5.0
+1688,2025-09-06,C030,Hetauda,Groceries,Cooking Oil,2,873.0,0.1,eSewa,3.0
+1689,2025-04-23,C092,Lalitpur,Groceries,Cooking Oil,5,924.0,0.05,Card,1.0
+1690,2025-12-02,C026,Pokhara,Clothing,Shoes,2,5716.0,0.0,Card,5.0
+1691,2025-02-19,C045,Kathmandu,Clothing,Jeans,1,3014.0,0.0,Cash,4.0
+1692,2025-08-29,C071,Lalitpur,Groceries,Cooking Oil,8,865.0,0.0,Card,3.0
+1693,2025-10-18,C107,Kathmandu,Electronics,Smartwatch,2,12041.0,0.1,Card,1.0
+1694,2025-01-26,C028,Lalitpur,Clothing,T-Shirt,1,1243.0,0.1,Cash,1.0
+1695,2025-09-12,C071,,Groceries,Noodles Box,4,717.0,0.0,Cash,5.0
+1696,2025-11-07,C008,Pokhara,Clothing,T-Shirt,2,1175.0,0.0,eSewa,4.0
+1697,2025-01-29,C010,Kathmandu,Home,Lamp,2,1732.0,0.0,Cash,2.0
+1698,2025-08-07,C093,Kathmandu,Home,Chair,1,6760.0,0.0,eSewa,4.0
+1699,2025-04-21,C087,Kathmandu,Home,Lamp,3,1864.0,0.1,Cash,3.0
+1700,2025-10-05,C046,,Clothing,Jacket,3,4299.0,0.05,eSewa,2.0
+1701,2025-02-20,C075,Hetauda,Electronics,Smartwatch,1,12388.0,0.0,Cash,3.0
+1702,2025-12-05,C046,Kathmandu,Clothing,Shoes,1,5278.0,0.05,Card,4.0
+1703,2025-11-24,C034,Lalitpur,Electronics,Laptop,2,81288.0,0.15,eSewa,3.0
+1704,2025-03-21,C052,Bhaktapur,Groceries,Noodles Box,1,718.0,0.0,eSewa,3.0
+1705,2025-05-18,C038,Kathmandu,Clothing,Jacket,1,4516.0,0.0,Card,4.0
+1706,2025-09-08,C098,Kathmandu,Home,Chair,3,6444.0,0.0,Card,4.0
+1707,2025-10-17,C050,Pokhara,Groceries,Cooking Oil,5,936.0,0.0,Cash,2.0
+1708,2025-07-08,C039,Bhaktapur,Groceries,Tea Pack,1,465.0,0.05,Card,1.0
+1709,2025-03-08,C065,Pokhara,Clothing,Jeans,3,2867.0,0.05,Card,1.0
+1710,2025-02-14,C091,Bhaktapur,Clothing,Shoes,1,5564.0,0.0,,4.0
+1711,2025-12-31,C033,Biratnagar,Groceries,Rice 25kg,2,3287.0,0.0,Card,5.0
+1712,2025-07-13,C113,Biratnagar,Home,Lamp,3,1809.0,0.1,eSewa,2.0
+1713,2025-11-19,C056,Hetauda,Groceries,Noodles Box,7,734.0,0.0,Card,5.0
+1714,2025-07-25,C080,,Groceries,Cooking Oil,8,917.0,0.05,Cash,
+1715,2025-11-29,C115,Biratnagar,Groceries,Cooking Oil,5,864.0,0.05,Cash,1.0
+1716,2025-02-07,C052,Biratnagar,Electronics,Phone,2,43642.0,0.1,Cash,1.0
+1717,2025-02-18,C024,Bhaktapur,Home,Chair,2,6712.0,0.1,Card,3.0
+1718,2025-12-02,C090,Biratnagar,Electronics,Headphones,1,3674.0,0.1,eSewa,2.0
+1719,2025-12-09,C001,Hetauda,Home,Desk,2,13438.0,0.05,eSewa,4.0
+1720,2025-05-15,C055,Pokhara,Groceries,Rice 25kg,6,3072.0,0.0,Card,1.0
+1721,2025-06-01,C118,Lalitpur,Clothing,Jeans,3,3079.0,0.0,Cash,5.0
+1722,2025-07-12,C050,Lalitpur,Clothing,Jeans,2,2869.0,0.0,Khalti,4.0
+1723,2025-06-27,C083,Biratnagar,Electronics,Laptop,1,81333.0,0.0,Cash,5.0
+1724,2025-03-22,C064,Pokhara,Groceries,Tea Pack,5,467.0,0.0,Card,5.0
+1725,2025-11-24,C026,Biratnagar,Electronics,Smartwatch,1,12361.0,0.0,Khalti,4.0
+1726,2025-04-18,C039,Biratnagar,Electronics,Headphones,1,3634.0,0.0,Card,
+1727,2025-10-14,C063,Hetauda,Electronics,Laptop,3,86279.0,0.0,Cash,5.0
+1728,2025-01-29,C013,Kathmandu,Electronics,Laptop,3,83492.0,0.0,Cash,4.0
+1729,2025-01-17,C050,Bhaktapur,Clothing,Jeans,3,3122.0,0.1,eSewa,2.0
+1730,2025-10-03,C050,Biratnagar,Clothing,T-Shirt,2,1176.0,0.05,Cash,4.0
+1731,2025-05-25,C101,Hetauda,Clothing,Shoes,3,5377.0,0.1,eSewa,3.0
+1732,2025-10-04,C015,Hetauda,Electronics,Headphones,1,3635.0,0.05,Card,4.0
+1733,2025-02-10,C102,Lalitpur,Electronics,Smartwatch,2,12217.0,0.1,Cash,4.0
+1734,2025-12-10,C050,Lalitpur,Clothing,Jacket,1,4678.0,0.1,Cash,
+1735,2025-10-23,C079,Kathmandu,Electronics,Phone,2,43452.0,0.0,eSewa,5.0
+1736,2025-11-20,C067,Hetauda,Home,Lamp,1,1881.0,0.15,Card,3.0
+1737,2025-02-28,C036,Kathmandu,Electronics,Headphones,1,3539.0,0.0,eSewa,4.0
+1738,2025-05-17,C112,Bhaktapur,Clothing,Jacket,2,4576.0,0.05,Card,3.0
+1739,2025-06-06,C027,Biratnagar,Clothing,T-Shirt,3,1250.0,0.1,Cash,5.0
+1740,2025-08-17,C005,Pokhara,Clothing,T-Shirt,2,1186.0,0.0,Card,4.0
+1741,2025-05-07,C091,Kathmandu,Electronics,Laptop,2,86866.0,0.05,Card,1.0
+1742,2025-01-26,C075,Kathmandu,Electronics,Laptop,2,86193.0,0.0,Card,4.0
+1743,2025-06-07,C107,Biratnagar,Groceries,Cooking Oil,8,926.0,0.0,eSewa,3.0
+1744,2025-04-19,C055,Lalitpur,Electronics,Smartwatch,1,12476.0,0.0,Khalti,5.0
+1745,2025-06-14,C003,Kathmandu,Clothing,Jacket,2,4581.0,0.0,eSewa,4.0
+1746,2025-03-25,C003,Bhaktapur,Clothing,T-Shirt,3,1148.0,0.0,eSewa,4.0
+1747,2025-04-22,C052,Kathmandu,Clothing,Jacket,1,4357.0,0.05,Card,4.0
+1748,2025-09-25,C030,Hetauda,Clothing,Shoes,2,5750.0,0.05,eSewa,5.0
+1749,2025-06-15,C111,Pokhara,Groceries,Tea Pack,8,471.0,0.0,Cash,5.0
+1750,2025-05-28,C015,Kathmandu,Groceries,Noodles Box,5,733.0,0.05,,4.0
+1751,2025-08-16,C106,Kathmandu,Clothing,Jacket,1,4292.0,0.0,Khalti,5.0
+1752,2025-10-28,C027,Lalitpur,Clothing,Jacket,2,4447.0,0.0,Cash,4.0
+1753,2025-06-11,C015,Pokhara,Electronics,Headphones,3,3591.0,0.1,Khalti,5.0
+1754,2025-09-08,C033,Biratnagar,Clothing,Jeans,1,3076.0,0.15,eSewa,5.0
+1755,2025-12-17,C018,Pokhara,Home,Blender,2,4026.0,0.0,Card,2.0
+1756,2025-08-11,C049,Pokhara,Electronics,Smartwatch,3,12131.0,0.0,Khalti,3.0
+1757,2025-11-27,C040,Kathmandu,Clothing,Shoes,1,5304.0,0.1,Cash,3.0
+1758,2025-11-02,C064,Kathmandu,Groceries,Cooking Oil,8,899.0,0.1,Cash,3.0
+1759,2025-01-26,C065,Hetauda,Electronics,Phone,3,43829.0,0.0,Cash,4.0
+1760,2025-07-02,C001,Kathmandu,Clothing,T-Shirt,2,1146.0,0.0,eSewa,3.0
+1761,2025-10-13,C015,Hetauda,Home,Lamp,2,1724.0,0.0,Card,4.0
+1762,2025-12-26,C020,Pokhara,Electronics,Phone,1,46849.0,0.05,Khalti,2.0
+1763,2025-07-15,C024,Kathmandu,Electronics,Phone,3,46101.0,0.15,Cash,3.0
+1764,2025-02-09,C012,Kathmandu,Electronics,Laptop,2,88671.0,0.05,Cash,4.0
+1765,2025-08-28,C038,Kathmandu,Groceries,Rice 25kg,3,3190.0,0.0,eSewa,4.0
+1766,2025-02-23,C066,Biratnagar,Electronics,Headphones,2,3470.0,0.05,Cash,4.0
+1767,2025-10-24,C038,Lalitpur,Electronics,Phone,2,44363.0,0.1,eSewa,5.0
+1768,2025-08-05,C040,Pokhara,Electronics,Smartwatch,2,12140.0,0.0,Card,5.0
+1769,2025-10-18,C057,Bhaktapur,Electronics,Phone,3,44332.0,0.1,Khalti,4.0
+1770,2025-11-18,C066,Lalitpur,Home,Blender,3,4303.0,0.0,eSewa,2.0
+1771,2025-09-25,C040,Hetauda,Electronics,Headphones,1,3605.0,0.0,Cash,2.0
+1772,2025-09-18,C027,Hetauda,Home,Lamp,3,1868.0,0.05,Cash,5.0
+1773,2025-10-25,C050,Bhaktapur,Home,Lamp,3,1754.0,0.0,Cash,
+1774,2025-11-12,C003,Biratnagar,Groceries,Cooking Oil,3,902.0,0.15,Khalti,5.0
+1775,2025-11-18,C060,Biratnagar,Electronics,Headphones,1,3403.0,,eSewa,4.0
+1776,2025-01-16,C113,Lalitpur,Groceries,Tea Pack,2,429.0,0.0,Card,3.0
+1777,2025-08-25,C048,Bhaktapur,Home,Desk,3,14291.0,0.0,Cash,4.0
+1778,2025-04-03,C013,Kathmandu,Electronics,Smartwatch,2,12059.0,0.05,Khalti,5.0
+1779,2025-11-16,C085,Biratnagar,Groceries,Tea Pack,2,460.0,0.0,Cash,5.0
+1780,2025-10-02,C016,Hetauda,Groceries,Rice 25kg,5,3068.0,0.1,eSewa,3.0
+1781,2025-06-29,C024,Kathmandu,Clothing,T-Shirt,1,1259.0,0.0,eSewa,4.0
+1782,2025-03-22,C018,Biratnagar,Groceries,Noodles Box,2,735.0,0.0,Cash,3.0
+1783,2025-05-25,C107,Hetauda,Clothing,Shoes,3,5481.0,0.05,Card,5.0
+1784,2025-10-14,C118,Kathmandu,Home,Blender,1,4354.0,0.0,Cash,3.0
+1785,2025-03-29,C069,Lalitpur,Groceries,Noodles Box,3,682.0,0.05,Card,5.0
+1786,2025-02-09,C075,,Clothing,Jacket,2,4607.0,0.05,Khalti,3.0
+1787,2025-11-22,C078,Hetauda,Groceries,Tea Pack,2,467.0,0.0,eSewa,4.0
+1788,2025-10-27,C074,Kathmandu,Clothing,Jacket,1,4642.0,0.1,eSewa,4.0
+1789,2025-03-27,C066,Pokhara,Groceries,Rice 25kg,1,3300.0,0.1,Card,3.0
+1790,2025-05-05,C119,Bhaktapur,Home,Blender,3,4184.0,0.1,Cash,5.0
+1791,2025-12-20,C088,Kathmandu,Electronics,Smartwatch,1,12384.0,0.0,eSewa,5.0
+1792,2025-10-15,C011,Pokhara,Clothing,Jacket,2,4586.0,0.0,Card,
+1793,2025-09-18,C048,Kathmandu,Clothing,Jeans,1,2890.0,0.1,,3.0
+1794,2025-05-12,C117,Kathmandu,Electronics,Headphones,1,3365.0,0.05,Card,5.0
+1795,2025-05-08,C049,Lalitpur,Electronics,Laptop,3,87311.0,0.05,eSewa,4.0
+1796,2025-01-17,C025,Bhaktapur,Clothing,Shoes,2,5569.0,0.05,eSewa,4.0
+1797,2025-10-19,C105,Lalitpur,Electronics,Smartwatch,2,12023.0,0.1,Cash,4.0
+1798,2025-01-19,C075,Biratnagar,Electronics,Headphones,3,3643.0,0.0,Khalti,4.0
+1799,2025-01-03,C068,Pokhara,Home,Desk,3,14223.0,0.05,Card,2.0
+1800,2025-10-19,C051,Kathmandu,Home,Chair,3,6432.0,0.0,Cash,4.0
+1801,2025-12-10,C015,Kathmandu,Home,Blender,3,4164.0,0.0,Cash,3.0
+1802,2025-10-25,C047,Kathmandu,Clothing,T-Shirt,2,1213.0,0.05,eSewa,3.0
+1803,2025-07-20,C053,Pokhara,Groceries,Noodles Box,7,718.0,0.0,Card,2.0
+1804,2025-07-27,C112,Kathmandu,Home,Lamp,1,1812.0,0.0,Card,3.0
+1805,2025-07-05,C037,Kathmandu,Electronics,Laptop,3,85074.0,0.1,Cash,5.0
+1806,2025-05-19,C018,Kathmandu,Electronics,Smartwatch,1,12272.0,0.1,eSewa,4.0
+1807,2025-08-11,C052,Bhaktapur,Home,Chair,3,6633.0,0.05,eSewa,1.0
+1808,2025-07-03,C120,Lalitpur,Electronics,Phone,3,46487.0,0.15,Cash,5.0
+1809,2025-09-12,C058,Hetauda,Clothing,Shoes,1,5259.0,0.0,Khalti,5.0
+1810,2025-11-24,C046,,Groceries,Rice 25kg,4,3282.0,0.1,,5.0
+1811,2025-12-29,C081,Lalitpur,Electronics,Headphones,3,3505.0,0.0,Cash,
+1812,2025-02-03,C078,Kathmandu,Electronics,Phone,2,43086.0,0.0,eSewa,5.0
+1813,2025-06-13,C036,Lalitpur,Groceries,Rice 25kg,5,3257.0,0.0,eSewa,4.0
+1814,2025-03-18,C117,Kathmandu,Home,Blender,3,4291.0,0.0,Cash,5.0
+1815,2025-05-31,C072,Pokhara,Electronics,Laptop,2,85201.0,0.05,eSewa,5.0
+1816,2025-05-03,C007,Pokhara,Groceries,Rice 25kg,4,3294.0,0.0,Cash,3.0
+1817,2025-03-16,C049,Pokhara,Groceries,Cooking Oil,3,882.0,0.05,,5.0
+1818,2025-10-27,C111,Kathmandu,Clothing,Shoes,3,5336.0,0.0,eSewa,5.0
+1819,2025-07-31,C048,Bhaktapur,Home,Lamp,2,1773.0,0.0,Khalti,5.0
+1820,2025-11-29,C069,Biratnagar,Clothing,Jeans,1,2973.0,0.15,Card,5.0
+1821,2025-01-14,C074,Biratnagar,Electronics,Headphones,3,3569.0,0.05,eSewa,4.0
+1822,2025-01-29,C085,Lalitpur,Home,Blender,1,4345.0,0.15,eSewa,4.0
+1823,2025-06-21,C105,Lalitpur,Clothing,Jacket,1,4599.0,0.0,Cash,4.0
+1824,2025-02-04,C018,Kathmandu,Home,Blender,2,4063.0,0.0,Cash,5.0
+1825,2025-04-22,C063,Bhaktapur,Groceries,Cooking Oil,6,888.0,0.05,Khalti,5.0
+1826,2025-12-26,C065,Lalitpur,Electronics,Smartwatch,2,11590.0,,Cash,5.0
+1827,2025-03-31,C019,Kathmandu,Home,Chair,3,6621.0,0.0,eSewa,5.0
+1828,2025-03-26,C081,Pokhara,Electronics,Smartwatch,3,11698.0,0.1,Cash,5.0
+1829,2025-09-02,C015,Hetauda,Groceries,Cooking Oil,6,902.0,0.05,eSewa,3.0
+1830,2025-08-01,C055,Lalitpur,Clothing,Jacket,1,4631.0,0.1,Cash,5.0
+1831,2025-09-05,C040,Pokhara,Home,Blender,1,4272.0,0.0,Khalti,2.0
+1832,2025-06-10,C019,Lalitpur,Home,Blender,3,4115.0,0.05,eSewa,4.0
+1833,2025-11-09,C099,Pokhara,Clothing,T-Shirt,2,1180.0,,Cash,2.0
+1834,2025-03-01,C030,Pokhara,Home,Desk,3,14215.0,0.15,eSewa,4.0
+1835,2025-07-02,C031,Kathmandu,Home,Chair,1,6532.0,0.0,eSewa,
+1836,2025-10-11,C103,Pokhara,Home,Desk,3,13435.0,0.0,Cash,2.0
+1837,2025-11-18,C106,Bhaktapur,Groceries,Noodles Box,3,726.0,0.0,Cash,4.0
+1838,2025-06-07,C005,Kathmandu,Groceries,Noodles Box,1,701.0,0.05,eSewa,5.0
+1839,2025-08-30,C034,Biratnagar,Clothing,Jacket,1,4488.0,0.15,eSewa,3.0
+1840,2025-01-30,C086,Kathmandu,Clothing,Shoes,2,5334.0,0.1,Cash,4.0
+1841,2025-03-14,C094,Bhaktapur,Electronics,Phone,3,44446.0,0.1,Khalti,3.0
+1842,2025-01-30,C120,Lalitpur,Groceries,Cooking Oil,3,885.0,0.15,Cash,2.0
+1843,2025-10-19,C067,Bhaktapur,Clothing,Shoes,2,5374.0,0.1,Cash,2.0
+1844,2025-05-03,C001,Lalitpur,Clothing,T-Shirt,1,1208.0,0.0,eSewa,4.0
+1845,2025-10-18,C105,Hetauda,Electronics,Phone,3,44830.0,0.05,Cash,5.0
+1846,2025-01-29,C020,Lalitpur,Groceries,Tea Pack,5,468.0,0.0,Cash,4.0
+1847,2025-11-17,C015,Bhaktapur,Clothing,Shoes,2,5743.0,0.0,Card,5.0
+1848,2025-11-11,C081,Bhaktapur,Home,Chair,3,6318.0,0.0,Cash,4.0
+1849,2025-02-07,C073,Kathmandu,Electronics,Phone,2,43200.0,0.0,Cash,5.0
+1850,2025-01-11,C008,Kathmandu,Groceries,Tea Pack,5,463.0,0.15,eSewa,5.0
+1851,2025-01-24,C021,Pokhara,Electronics,Laptop,1,89206.0,0.15,Card,4.0
+1852,2025-11-15,C071,Kathmandu,Electronics,Phone,2,46636.0,0.0,eSewa,2.0
+1853,2025-04-10,C031,Pokhara,Groceries,Rice 25kg,5,3048.0,0.1,eSewa,2.0
+1854,2025-08-22,C083,Pokhara,Groceries,Rice 25kg,2,3120.0,0.0,Card,4.0
+1855,2025-07-01,C050,Lalitpur,Electronics,Headphones,2,3340.0,0.0,Cash,4.0
+1856,2025-11-02,C071,Kathmandu,Clothing,Jacket,2,4644.0,0.0,eSewa,3.0
+1857,2025-07-28,C057,Biratnagar,Home,Desk,1,14114.0,,Cash,5.0
+1858,2025-08-02,C044,,Groceries,Noodles Box,2,701.0,0.0,Cash,5.0
+1859,2025-12-27,C042,Bhaktapur,Clothing,Jeans,2,3016.0,0.0,eSewa,3.0
+1860,2025-03-05,C084,Kathmandu,Clothing,T-Shirt,1,1170.0,0.0,eSewa,3.0
+1861,2025-11-10,C062,,Home,Lamp,2,1818.0,0.0,eSewa,3.0
+1862,2025-01-23,C072,Kathmandu,Home,Blender,3,4003.0,0.15,Cash,4.0
+1863,2025-07-23,C070,Bhaktapur,Groceries,Noodles Box,7,710.0,0.0,Cash,5.0
+1864,2025-11-22,C025,Pokhara,Home,Desk,2,14328.0,0.0,Card,4.0
+1865,2025-10-06,C110,Hetauda,Electronics,Laptop,2,86471.0,0.05,eSewa,2.0
+1866,2025-10-10,C068,Pokhara,Groceries,Rice 25kg,7,3146.0,0.0,Card,4.0
+1867,2025-04-23,C087,,Groceries,Tea Pack,1,465.0,0.05,Cash,2.0
+1868,2025-06-28,C106,Kathmandu,Groceries,Rice 25kg,3,3269.0,0.0,Cash,
+1869,2025-06-06,C111,Lalitpur,Electronics,Smartwatch,2,11554.0,0.05,eSewa,4.0
+1870,2025-08-11,C081,Pokhara,Electronics,Laptop,2,82409.0,0.05,eSewa,4.0
+1871,2025-07-16,C095,Pokhara,Home,Chair,2,6589.0,0.05,Cash,4.0
+1872,2025-05-20,C057,Kathmandu,Electronics,Smartwatch,1,11747.0,0.05,Cash,5.0
+1873,2025-05-11,C089,Kathmandu,Groceries,Noodles Box,7,673.0,0.0,Cash,1.0
+1874,2025-04-17,C039,Kathmandu,Clothing,Jacket,2,4345.0,0.0,Cash,5.0
+1875,2025-06-05,C086,Hetauda,Home,Chair,3,6283.0,0.0,Card,1.0
+1876,2025-03-05,C011,Pokhara,Groceries,Cooking Oil,2,898.0,0.05,Cash,3.0
+1877,2025-11-19,C110,Kathmandu,Clothing,Jeans,3,3032.0,0.0,eSewa,5.0
+1878,2025-09-14,C030,Hetauda,Clothing,Shoes,2,5322.0,0.0,eSewa,4.0
+1879,2025-02-26,C079,Kathmandu,Home,Blender,2,4289.0,0.05,Khalti,
+1880,2025-10-12,C002,Pokhara,Home,Blender,1,4108.0,0.0,Khalti,4.0
+1881,2025-11-14,C019,Bhaktapur,Clothing,Jacket,2,4415.0,0.0,Cash,5.0
+1882,2025-04-12,C119,Hetauda,Home,Lamp,3,1750.0,0.05,Cash,5.0
+1883,2025-03-06,C101,Bhaktapur,Groceries,Cooking Oil,3,926.0,0.0,Cash,4.0
+1884,2025-01-04,C027,Pokhara,Clothing,Jacket,1,4707.0,0.1,eSewa,1.0
+1885,2025-01-21,C016,Hetauda,Electronics,Phone,1,44966.0,0.15,Cash,4.0
+1886,2025-10-26,C098,Kathmandu,Clothing,Jacket,2,4294.0,0.15,Card,3.0
+1887,2025-12-26,C119,Hetauda,Clothing,Shoes,2,5368.0,0.0,,1.0
+1888,2025-01-20,C021,Biratnagar,Electronics,Laptop,3,82093.0,0.0,,4.0
+1889,2025-10-23,C080,Hetauda,Electronics,Laptop,3,87913.0,0.05,eSewa,5.0
+1890,2025-01-31,C035,Kathmandu,Home,Lamp,2,1725.0,0.05,eSewa,1.0
+1891,2025-09-10,C090,Kathmandu,Clothing,Jacket,2,4710.0,0.05,Card,5.0
+1892,2025-10-25,C051,Bhaktapur,Groceries,Cooking Oil,4,908.0,0.0,Khalti,5.0
+1893,2025-06-03,C016,Lalitpur,Electronics,Phone,1,45080.0,0.0,Cash,5.0
+1894,2025-01-05,C039,Lalitpur,Electronics,Smartwatch,2,12417.0,0.0,Cash,3.0
+1895,2025-09-11,C065,Hetauda,Groceries,Tea Pack,4,429.0,0.0,Card,4.0
+1896,2025-12-28,C096,Lalitpur,Groceries,Cooking Oil,4,925.0,0.0,eSewa,2.0
+1897,2025-04-20,C003,Pokhara,Clothing,Jeans,3,2885.0,0.15,eSewa,3.0
+1898,2025-03-22,C115,Pokhara,Electronics,Headphones,2,3619.0,0.0,Cash,3.0
+1899,2025-02-22,C078,Kathmandu,Electronics,Smartwatch,2,12035.0,0.05,Khalti,3.0
+1900,2025-08-25,C106,Kathmandu,Clothing,Jacket,3,4303.0,0.15,Cash,3.0
+1901,2025-09-12,C112,Kathmandu,Clothing,Jeans,2,3100.0,0.0,Card,3.0
+1902,2025-11-02,C019,Biratnagar,Clothing,Shoes,1,5240.0,0.05,eSewa,5.0
+1903,2025-10-24,C012,Bhaktapur,Electronics,Smartwatch,1,11566.0,0.05,Khalti,5.0
+1904,2025-11-23,C094,Lalitpur,Clothing,Jeans,3,3089.0,0.0,eSewa,3.0
+1905,2025-11-05,C023,Pokhara,Groceries,Cooking Oil,5,897.0,,Khalti,5.0
+1906,2025-04-16,C018,Bhaktapur,Home,Blender,1,4360.0,0.1,Cash,
+1907,2025-08-25,C057,Biratnagar,Clothing,Jeans,3,3041.0,0.1,eSewa,4.0
+1908,2025-05-07,C110,Hetauda,Electronics,Smartwatch,3,12148.0,0.1,eSewa,5.0
+1909,2025-05-21,C096,Lalitpur,Clothing,Jacket,2,4407.0,0.15,Card,4.0
+1910,2025-12-03,C063,Biratnagar,Clothing,T-Shirt,1,1156.0,0.0,Card,3.0
+1911,2025-10-09,C024,Lalitpur,Groceries,Rice 25kg,2,3348.0,0.1,Khalti,4.0
+1912,2025-12-21,C041,Pokhara,Groceries,Rice 25kg,3,3074.0,0.05,Cash,4.0
+1913,2025-06-27,C083,Biratnagar,Groceries,Tea Pack,6,451.0,0.05,Card,4.0
+1914,2025-08-17,C019,Pokhara,Groceries,Rice 25kg,2,3127.0,0.1,,4.0
+1915,2025-07-27,C063,Pokhara,Groceries,Tea Pack,6,439.0,0.1,Khalti,4.0
+1916,2025-02-15,C002,Pokhara,Groceries,Tea Pack,5,454.0,0.1,Khalti,3.0
+1917,2025-04-11,C040,Lalitpur,Electronics,Headphones,1,3604.0,0.0,Khalti,4.0
+1918,2025-08-13,C030,Lalitpur,Electronics,Smartwatch,2,12333.0,0.05,,3.0
+1919,2025-01-29,C082,Bhaktapur,Clothing,Shoes,3,5703.0,,Khalti,5.0
+1920,2025-12-02,C110,Pokhara,Home,Chair,3,6365.0,,Card,
+1921,2025-02-22,C018,Kathmandu,Electronics,Phone,1,44846.0,0.1,eSewa,4.0
+1922,2025-03-26,C096,Biratnagar,Groceries,Noodles Box,4,666.0,0.1,Card,5.0
+1923,2025-10-27,C079,Pokhara,Home,Lamp,3,1844.0,0.0,eSewa,1.0
+1924,2025-02-11,C117,Hetauda,Clothing,Jeans,1,2941.0,0.05,eSewa,3.0
+1925,2025-11-25,C110,Kathmandu,Electronics,Phone,1,45277.0,0.0,eSewa,4.0
+1926,2025-10-19,C013,Lalitpur,Clothing,Jacket,2,4351.0,0.0,Cash,4.0
+1927,2025-01-30,C090,Lalitpur,Electronics,Headphones,2,3612.0,0.0,Cash,5.0
+1928,2025-10-11,C072,Biratnagar,Groceries,Tea Pack,8,464.0,0.15,Card,5.0
+1929,2025-09-27,C014,Kathmandu,Home,Lamp,1,1868.0,0.0,Cash,4.0
+1930,2025-10-25,C031,Hetauda,Home,Desk,1,13364.0,0.15,eSewa,4.0
+1931,2025-11-09,C112,Lalitpur,Clothing,Jacket,2,4722.0,0.0,Cash,4.0
+1932,2025-10-17,C066,Lalitpur,Clothing,Jeans,1,2924.0,0.1,eSewa,3.0
+1933,2025-09-07,C041,Lalitpur,Clothing,Jacket,1,4414.0,0.05,Cash,2.0
+1934,2025-05-18,C039,Kathmandu,Groceries,Tea Pack,2,439.0,0.05,Cash,5.0
+1935,2025-10-13,C101,Lalitpur,Groceries,Noodles Box,3,684.0,0.05,eSewa,5.0
+1936,2025-12-13,C035,Kathmandu,Electronics,Laptop,1,85448.0,0.1,Cash,5.0
+1937,2025-09-08,C020,Pokhara,Groceries,Noodles Box,8,682.0,0.15,Cash,3.0
+1938,2025-10-06,C069,Lalitpur,Electronics,Headphones,1,3463.0,0.05,Cash,1.0
+1939,2025-07-06,C120,Lalitpur,Groceries,Noodles Box,8,711.0,0.0,Cash,4.0
+1940,2025-10-25,C022,Kathmandu,Electronics,Laptop,2,87856.0,0.0,eSewa,5.0
+1941,2025-12-31,C031,Kathmandu,Clothing,Jeans,2,3058.0,0.1,Cash,2.0
+1942,2025-03-10,C057,Kathmandu,Groceries,Noodles Box,8,707.0,0.0,Card,2.0
+1943,2025-03-28,C024,Kathmandu,Electronics,Smartwatch,3,11577.0,0.05,eSewa,2.0
+1944,2025-08-18,C079,Lalitpur,Clothing,Jacket,1,4642.0,0.05,Card,5.0
+1945,2025-07-25,C031,Kathmandu,Clothing,Shoes,1,5246.0,0.0,eSewa,5.0
+1946,2025-09-01,C016,Hetauda,Electronics,Laptop,1,82996.0,0.1,Cash,4.0
+1947,2025-01-21,C032,Kathmandu,Home,Desk,3,13380.0,0.1,Khalti,2.0
+1948,2025-06-22,C112,Kathmandu,Groceries,Tea Pack,1,458.0,0.1,Card,5.0
+1949,2025-09-06,C113,Hetauda,Groceries,Cooking Oil,8,888.0,0.1,Cash,4.0
+1950,2025-09-07,C061,Kathmandu,Clothing,Jeans,2,3046.0,0.1,Khalti,3.0
+1951,2025-10-04,C049,Pokhara,Clothing,Jacket,2,4431.0,0.05,eSewa,
+1952,2025-10-17,C099,Hetauda,Electronics,Headphones,2,3485.0,0.15,eSewa,4.0
+1953,2025-10-01,C024,Hetauda,Electronics,Smartwatch,1,11950.0,0.0,Khalti,3.0
+1954,2025-11-01,C079,Bhaktapur,Electronics,Phone,2,42955.0,0.05,Cash,5.0
+1955,2025-09-24,C082,Kathmandu,Groceries,Tea Pack,8,447.0,0.1,eSewa,4.0
+1956,2025-08-17,C086,Lalitpur,Groceries,Noodles Box,2,710.0,0.0,eSewa,4.0
+1957,2025-09-16,C027,Hetauda,Groceries,Rice 25kg,6,3215.0,0.0,Card,4.0
+1958,2025-02-13,C086,Hetauda,Clothing,T-Shirt,3,1149.0,0.05,Cash,4.0
+1959,2025-04-27,C074,Kathmandu,Clothing,Jeans,1,3050.0,0.0,Cash,1.0
+1960,2025-08-13,C106,Pokhara,Clothing,T-Shirt,3,1177.0,0.15,Khalti,4.0
+1961,2025-11-19,C021,Pokhara,Clothing,Shoes,1,5233.0,0.0,Cash,3.0
+1962,2025-10-09,C074,Kathmandu,Clothing,T-Shirt,3,1159.0,0.0,Cash,4.0
+1963,2025-02-08,C100,Bhaktapur,Electronics,Smartwatch,3,11997.0,0.05,eSewa,5.0
+1964,2025-09-10,C034,Kathmandu,Electronics,Laptop,1,83388.0,0.0,eSewa,4.0
+1965,2025-04-05,C090,Pokhara,Groceries,Cooking Oil,7,917.0,0.0,Cash,4.0
+1966,2025-10-20,C012,Kathmandu,Clothing,Jeans,1,2922.0,0.05,eSewa,3.0
+1967,2025-11-09,C087,Lalitpur,Groceries,Rice 25kg,6,3287.0,0.05,Card,4.0
+1968,2025-09-10,C073,Kathmandu,Electronics,Laptop,1,83185.0,0.0,eSewa,3.0
+1969,2025-09-09,C024,Pokhara,Home,Desk,1,14169.0,0.05,,5.0
+1970,2025-05-25,C008,Kathmandu,Electronics,Headphones,1,3605.0,0.05,Cash,4.0
+1971,2025-07-10,C090,Hetauda,Clothing,Jeans,1,2966.0,0.1,eSewa,5.0
+1972,2025-11-17,C029,Kathmandu,Electronics,Laptop,1,81148.0,0.0,Cash,4.0
+1973,2025-10-18,C060,Lalitpur,Electronics,Headphones,2,3512.0,0.0,Card,5.0
+1974,2025-08-10,C008,Kathmandu,Groceries,Noodles Box,7,735.0,0.15,Cash,2.0
+1975,2025-06-06,C116,Kathmandu,Clothing,Jacket,2,4711.0,0.05,eSewa,3.0
+1976,2025-01-22,C066,Kathmandu,Home,Chair,1,6319.0,0.0,Khalti,2.0
+1977,2025-03-02,C112,Kathmandu,Clothing,T-Shirt,1,1231.0,0.1,eSewa,1.0
+1978,2025-03-24,C020,Kathmandu,Clothing,Shoes,3,5415.0,0.0,Khalti,5.0
+1979,2025-06-09,C025,Lalitpur,Clothing,T-Shirt,1,1159.0,0.1,Khalti,5.0
+1980,2025-12-08,C074,Bhaktapur,Electronics,Phone,1,45747.0,0.1,Card,4.0
+1981,2025-08-04,C073,Kathmandu,Groceries,Cooking Oil,8,900.0,0.15,Card,4.0
+1982,2025-04-11,C095,Pokhara,Groceries,Rice 25kg,5,3213.0,0.15,Khalti,4.0
+1983,2025-02-15,C112,Lalitpur,Home,Blender,2,4338.0,0.0,Khalti,4.0
+1984,2025-05-25,C099,Kathmandu,Clothing,Shoes,3,5410.0,0.1,Khalti,5.0
+1985,2025-11-07,C017,Pokhara,Electronics,Headphones,1,3558.0,0.0,eSewa,4.0
+1986,2025-06-13,C038,Kathmandu,Groceries,Cooking Oil,8,888.0,0.05,Cash,5.0
+1987,2025-10-29,C110,Kathmandu,Clothing,Jeans,2,2863.0,0.05,Khalti,3.0
+1988,2025-11-04,C066,Pokhara,Electronics,Smartwatch,2,11854.0,,Khalti,5.0
+1989,2025-02-17,C105,Hetauda,Clothing,Shoes,2,5748.0,0.0,eSewa,1.0
+1990,2025-09-17,C068,Hetauda,Groceries,Tea Pack,3,449.0,0.0,Khalti,4.0
+1991,2025-12-14,C006,Hetauda,Home,Chair,1,6245.0,0.0,eSewa,5.0
+1992,2025-06-21,C057,Pokhara,Groceries,Cooking Oil,3,917.0,0.0,Khalti,3.0
+1993,2025-01-22,C099,Kathmandu,Groceries,Rice 25kg,8,3348.0,0.15,Cash,2.0
+1994,2025-11-30,C079,Pokhara,Electronics,Smartwatch,1,12490.0,0.05,Khalti,4.0
+1995,2025-11-21,C016,Kathmandu,Groceries,Noodles Box,1,705.0,0.1,Cash,4.0
+1996,2025-08-11,C026,Kathmandu,Clothing,Jeans,2,2963.0,0.1,Cash,5.0
+1997,2025-08-24,C103,Kathmandu,Home,Chair,3,6552.0,0.1,Cash,5.0
+1998,2025-04-01,C118,Pokhara,Electronics,Phone,2,46422.0,0.0,Card,4.0
+1999,2025-11-08,C091,Pokhara,Groceries,Tea Pack,1,466.0,0.1,Cash,5.0
+2000,2025-08-01,C012,Kathmandu,Clothing,Jeans,2,3096.0,0.1,Khalti,4.0
+1508,2025-03-02,C010,Biratnagar,Groceries,Cooking Oil,5,891.0,0.0,eSewa,3.0
+1819,2025-07-31,C048,Bhaktapur,Home,Lamp,2,1773.0,0.0,Khalti,5.0
+1453,2025-10-27,C102,Kathmandu,Home,Lamp,3,1845.0,0.0,Card,3.0
+1369,2025-08-14,C080,Kathmandu,Clothing,Jacket,3,4648.0,0.05,Khalti,3.0
+1243,2025-01-12,C110,,Electronics,Phone,2,44127.0,0.0,eSewa,5.0
+1930,2025-10-25,C031,Hetauda,Home,Desk,1,13364.0,0.15,eSewa,4.0
+1263,2025-04-01,C071,Kathmandu,Clothing,Jacket,1,4345.0,0.0,Card,
+1811,2025-12-29,C081,Lalitpur,Electronics,Headphones,3,3505.0,0.0,Cash,
+1319,2025-08-01,C092,Kathmandu,Clothing,Shoes,2,5449.0,0.0,Card,3.0
+1050,2025-04-27,C110,Kathmandu,Electronics,Headphones,3,3668.0,0.05,Cash,4.0
+1447,2025-03-27,C081,Bhaktapur,Groceries,Noodles Box,4,723.0,0.05,eSewa,4.0
+1143,2025-07-19,C080,Hetauda,Groceries,Noodles Box,4,687.0,0.0,eSewa,3.0
+1969,2025-09-09,C024,Pokhara,Home,Desk,1,14169.0,0.05,,5.0
+1346,2025-09-24,C048,Bhaktapur,Groceries,Tea Pack,8,431.0,0.05,Card,4.0
+1972,2025-11-17,C029,Kathmandu,Electronics,Laptop,1,81148.0,0.0,Cash,4.0
